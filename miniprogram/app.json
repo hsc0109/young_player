@@ -1,0 +1,40 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/index",
+    "pages/watchlist/index"
+  ],
+  "window": {
+    "backgroundColor": "#121212",
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#121212",
+    "navigationBarTitleText": "足坛新星雷达",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#B0B0B0",
+    "selectedColor": "#00E676",
+    "backgroundColor": "#1E1E1E",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "🔍 发现"
+      },
+      {
+        "pagePath": "pages/watchlist/index",
+        "text": "⭐ 关注"
+      }
+    ]
+  },
+  "darkmode": true,
+  "themeLocation": "theme.json",
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于获取附近的足球赛事"
+    }
+  }
+}

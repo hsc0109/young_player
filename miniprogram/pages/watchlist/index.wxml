@@ -1,0 +1,75 @@
+<!--pages/watchlist/index.wxml-->
+<view class="container">
+  <!-- 未登录状态 -->
+  <view class="empty-state" wx:if="{{!isLoggedIn && !loading}}">
+    <view class="empty-state-icon">👤</view>
+    <view class="empty-state-text text-primary">请先登录</view>
+    <view class="empty-state-hint text-secondary">登录后可以关注喜欢的球员</view>
+  </view>
+
+  <!-- 已登录但无关注 -->
+  <view class="empty-state" wx:elif="{{isLoggedIn && favoriteList.length === 0 && !loading}}">
+    <view class="empty-state-icon">⭐</view>
+    <view class="empty-state-text text-primary">还没有关注的球员</view>
+    <view class="empty-state-hint text-secondary">去发现页面关注感兴趣的球员吧</view>
+  </view>
+
+  <!-- 加载中 -->
+  <view class="loading" wx:elif="{{loading}}">
+    <text>加载中...</text>
+  </view>
+
+  <!-- 关注列表 -->
+  <view class="watchlist-content" wx:else>
+    <!-- 周报 Banner -->
+    <view class="weekly-banner" wx:if="{{weeklyStats.goalsCount > 0 || weeklyStats.injuredCount > 0}}">
+      <text class="banner-icon">📊</text>
+      <text class="banner-text">
+        本周你的阵容中有 
+        <text class="highlight-green" wx:if="{{weeklyStats.goalsCount > 0}}">{{weeklyStats.goalsCount}} 人进球</text>
+        <text wx:if="{{weeklyStats.goalsCount > 0 && weeklyStats.injuredCount > 0}}">, </text>
+        <text class="highlight-red" wx:if="{{weeklyStats.injuredCount > 0}}">{{weeklyStats.injuredCount}} 人受伤</text>
+      </text>
+    </view>
+
+    <!-- 球员列表 -->
+    <view class="favorite-list">
+      <view 
+        class="player-card" 
+        wx:for="{{favoriteList}}" 
+        wx:key="_id"
+        data-id="{{item._id}}"
+        bindtap="navigateToDetail">
+        
+        <!-- 左侧：头像 -->
+        <view class="player-avatar-section">
+          <image class="player-avatar" src="{{item.base_info.avatar}}" mode="aspectFill" />
+        </view>
+
+        <!-- 中间：信息区 -->
+        <view class="player-info-section">
+          <view class="player-name-row">
+            <text class="player-name">{{item.base_info.name}}</text>
+            <text class="player-age">{{item.base_info.age}}岁</text>
+          </view>
+          <view class="player-meta-row">
+            <text class="player-position">{{item.base_info.position}}</text>
+            <text class="player-club">{{item.base_info.club}}</text>
+          </view>
+          <view class="player-stats-row">
+            <text class="stat-mini">⚽ {{item.live_stats.goals}}</text>
+            <text class="stat-mini">🎯 {{item.live_stats.assists}}</text>
+            <text class="stat-mini">⭐ {{item.live_stats.form_score}}</text>
+          </view>
+        </view>
+
+        <!-- 右侧：状态 -->
+        <view class="player-status-section">
+          <text class="status-badge {{item.live_stats.status === 'Starter' ? 'status-starter' : item.live_stats.status === 'Injured' ? 'status-injured' : 'status-substitute'}}">
+            {{item.live_stats.status === 'Starter' ? '首发' : item.live_stats.status === 'Injured' ? '伤缺' : '替补'}}
+          </text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,242 @@
+<!--pages/detail/index.wxml-->
+<view class="container">
+  <!-- 加载中 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text>⚽ 加载中...</text>
+  </view>
+
+  <!-- 球员详情 -->
+  <scroll-view class="detail-content" scroll-y wx:else>
+    
+    <!-- ==================== Section 1: 档案与身价 ==================== -->
+    <view class="profile-section">
+      <!-- 队徽背景（低透明度） -->
+      <image class="club-logo-bg" src="{{clubLogoUrl}}" mode="aspectFit" />
+      
+      <!-- 内容区 -->
+      <view class="profile-content">
+        <!-- 头像 + 队徽 -->
+        <view class="avatar-wrapper">
+          <image 
+            class="player-avatar-large" 
+            src="{{avatarUrl}}" 
+            mode="aspectFill"
+            data-type="avatar"
+            binderror="onImageError"
+          />
+          <image 
+            class="club-logo-overlay" 
+            src="{{clubLogoUrl}}" 
+            mode="aspectFit"
+            data-type="club"
+            binderror="onImageError"
+          />
+        </view>
+
+        <!-- 球员信息 -->
+        <view class="player-info">
+          <view class="player-name-large">{{player.base_info.name}}</view>
+          <view class="player-meta-row">
+            <text class="meta-position">{{player.base_info.position}}</text>
+            <text class="meta-divider">|</text>
+            <text class="meta-text">{{player.base_info.age}}岁</text>
+            <text class="meta-divider">|</text>
+            <text class="meta-text">{{player.base_info.nation}}</text>
+          </view>
+          <view class="player-club-row">
+            <text class="club-name">{{player.base_info.club}}</text>
+          </view>
+        </view>
+
+        <!-- 身价数据 Grid -->
+        <view class="market-grid">
+          <view class="market-item">
+            <text class="market-label">身价</text>
+            <text class="market-value">{{player.market_info.value_euro}}</text>
+          </view>
+          <view class="market-item">
+            <text class="market-label">周薪</text>
+            <text class="market-value">{{player.market_info.wage_euro}}</text>
+          </view>
+          <view class="market-item">
+            <text class="market-label">合同</text>
+            <text class="market-value">至{{player.market_info.contract_end}}</text>
+          </view>
+        </view>
+
+        <!-- 能力值 -->
+        <view class="ability-row">
+          <view class="ability-item">
+            <text class="ability-label">当前能力</text>
+            <text class="ability-value ca">{{player.game_stats.ca}}</text>
+          </view>
+          <view class="ability-divider"></view>
+          <view class="ability-item">
+            <text class="ability-label">潜在能力</text>
+            <text class="ability-value pa">{{player.game_stats.pa}}</text>
+          </view>
+          <view class="ability-divider"></view>
+          <view class="ability-item">
+            <text class="ability-label">FM潜力</text>
+            <text class="ability-value potential">{{player.game_stats.fm_potential}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- ==================== Section 2: 核心能力雷达（免费） ==================== -->
+    <view class="radar-section">
+      <view class="section-header">
+        <text class="section-title">⚡ 核心能力雷达</text>
+        <view class="section-badge free">免费</view>
+      </view>
+
+      <!-- Canvas 雷达图 -->
+      <view class="radar-container">
+        <canvas 
+          type="2d" 
+          id="radarCanvas" 
+          class="radar-canvas"
+        ></canvas>
+      </view>
+
+      <!-- 详细属性 -->
+      <view class="attributes-detail">
+        <view class="attr-item">
+          <text class="attr-label">速度</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.pace}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.pace}}</text>
+        </view>
+        <view class="attr-item">
+          <text class="attr-label">射门</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.shooting}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.shooting}}</text>
+        </view>
+        <view class="attr-item">
+          <text class="attr-label">传球</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.passing}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.passing}}</text>
+        </view>
+        <view class="attr-item">
+          <text class="attr-label">盘带</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.dribbling}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.dribbling}}</text>
+        </view>
+        <view class="attr-item">
+          <text class="attr-label">防守</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.defending}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.defending}}</text>
+        </view>
+        <view class="attr-item">
+          <text class="attr-label">体能</text>
+          <view class="attr-bar">
+            <view class="attr-fill" style="width: {{player.attributes_hex.physical}}%"></view>
+          </view>
+          <text class="attr-value">{{player.attributes_hex.physical}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- ==================== Section 3: 实时动态追踪（需解锁） ==================== -->
+    <view class="realtime-section">
+      <view class="section-header">
+        <text class="section-title">📊 实时动态追踪</text>
+        <view class="section-badge locked" wx:if="{{!isRealTimeUnlocked}}">🔒 锁定</view>
+        <view class="section-badge unlocked" wx:else>✅ 已解锁</view>
+      </view>
+
+      <!-- 锁定状态 -->
+      <view class="realtime-content {{isRealTimeUnlocked ? '' : 'locked'}}" wx:if="{{!isRealTimeUnlocked}}">
+        <!-- 模糊遮罩 -->
+        <view class="blur-overlay">
+          <view class="unlock-card" bindtap="showRewardedVideoAd">
+            <text class="unlock-icon">🎬</text>
+            <text class="unlock-title">观看视频解锁</text>
+            <text class="unlock-subtitle">本周动态 · 近期评分 · 进球助攻</text>
+          </view>
+        </view>
+
+        <!-- 预览内容（模糊） -->
+        <view class="realtime-preview">
+          <view class="stat-card">
+            <text class="stat-card-label">近期评分</text>
+            <text class="stat-card-value">{{player.real_time_stats.form_rating}}</text>
+          </view>
+          <view class="stat-card">
+            <text class="stat-card-label">进球</text>
+            <text class="stat-card-value">{{player.real_time_stats.goals}}</text>
+          </view>
+          <view class="stat-card">
+            <text class="stat-card-label">助攻</text>
+            <text class="stat-card-value">{{player.real_time_stats.assists}}</text>
+          </view>
+          <view class="stat-card">
+            <text class="stat-card-label">状态</text>
+            <text class="stat-card-value">{{player.real_time_stats.status}}</text>
+          </view>
+        </view>
+      </view>
+
+      <!-- 解锁状态 -->
+      <view class="realtime-content-unlocked" wx:else>
+        <view class="stats-cards">
+          <view class="stat-card-large">
+            <text class="stat-card-label">近期评分</text>
+            <text class="stat-card-value highlight">{{player.real_time_stats.form_rating}}</text>
+            <text class="stat-card-hint">最近5场平均</text>
+          </view>
+          <view class="stat-card-large">
+            <text class="stat-card-label">进球</text>
+            <text class="stat-card-value">{{player.real_time_stats.goals}}</text>
+            <text class="stat-card-hint">本赛季</text>
+          </view>
+          <view class="stat-card-large">
+            <text class="stat-card-label">助攻</text>
+            <text class="stat-card-value">{{player.real_time_stats.assists}}</text>
+            <text class="stat-card-hint">本赛季</text>
+          </view>
+        </view>
+
+        <view class="status-row">
+          <text class="status-label">球员状态</text>
+          <text class="status-value {{player.real_time_stats.status === 'Starter' ? 'starter' : 'substitute'}}">
+            {{player.real_time_stats.status === 'Starter' ? '首发' : '替补'}}
+          </text>
+        </view>
+
+        <view class="update-time">
+          <text>更新时间: {{player.real_time_stats.last_match_date}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 标签云 -->
+    <view class="tags-section" wx:if="{{player.game_stats.tags.length > 0}}">
+      <view class="section-header">
+        <text class="section-title">🏷️ 球员标签</text>
+      </view>
+      <view class="tags-cloud">
+        <text class="tag-item" wx:for="{{player.game_stats.tags}}" wx:key="*this">{{item}}</text>
+      </view>
+    </view>
+
+  </scroll-view>
+
+  <!-- ==================== 底部操作栏 ==================== -->
+  <view class="action-bar" wx:if="{{!loading}}">
+    <view class="favorite-button {{isFavorited ? 'favorited' : ''}}" bindtap="toggleFavorite">
+      <text class="favorite-icon">{{isFavorited ? '★' : '☆'}}</text>
+      <text class="favorite-text">{{isFavorited ? '已收藏' : '收藏'}}</text>
+    </view>
+  </view>
+</view>

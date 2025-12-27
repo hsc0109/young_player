@@ -1,0 +1,566 @@
+/* pages/detail/index.wxss */
+/* 暗黑数据风 - 详情页样式 */
+
+.container {
+  min-height: 100vh;
+  background-color: #121212;
+  position: relative;
+}
+
+.detail-content {
+  height: 100vh;
+  padding-bottom: 160rpx;
+}
+
+/* ==================== 加载状态 ==================== */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #666666;
+  font-size: 32rpx;
+}
+
+/* ==================== Section 1: 档案与身价 ==================== */
+.profile-section {
+  position: relative;
+  background: linear-gradient(180deg, #1E1E1E 0%, #121212 100%);
+  padding: 48rpx 32rpx;
+  overflow: hidden;
+}
+
+/* 队徽背景 */
+.club-logo-bg {
+  position: absolute;
+  top: -50rpx;
+  right: -50rpx;
+  width: 400rpx;
+  height: 400rpx;
+  opacity: 0.05;
+  transform: rotate(15deg);
+}
+
+.profile-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* 头像区域 */
+.avatar-wrapper {
+  position: relative;
+  width: 200rpx;
+  height: 200rpx;
+  margin: 0 auto 32rpx;
+}
+
+.player-avatar-large {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: 20rpx;
+  border: 4rpx solid #2A2A2A;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.5);
+}
+
+.club-logo-overlay {
+  position: absolute;
+  bottom: -16rpx;
+  right: -16rpx;
+  width: 80rpx;
+  height: 80rpx;
+  background-color: #1E1E1E;
+  border-radius: 50%;
+  border: 4rpx solid #121212;
+  padding: 8rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.5);
+}
+
+/* 球员信息 */
+.player-info {
+  text-align: center;
+  margin-bottom: 32rpx;
+}
+
+.player-name-large {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 16rpx;
+  text-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.5);
+}
+
+.player-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12rpx;
+}
+
+.meta-position {
+  font-size: 24rpx;
+  color: #00E676;
+  background-color: rgba(0, 230, 118, 0.15);
+  padding: 6rpx 16rpx;
+  border-radius: 8rpx;
+  font-weight: 500;
+}
+
+.meta-divider {
+  margin: 0 12rpx;
+  color: #424242;
+  font-size: 20rpx;
+}
+
+.meta-text {
+  font-size: 26rpx;
+  color: #B0B0B0;
+}
+
+.player-club-row {
+  margin-top: 8rpx;
+}
+
+.club-name {
+  font-size: 28rpx;
+  color: #666666;
+}
+
+/* 身价数据 Grid */
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin-bottom: 32rpx;
+}
+
+.market-item {
+  background-color: rgba(30, 30, 30, 0.8);
+  border-radius: 12rpx;
+  padding: 20rpx;
+  text-align: center;
+  border: 1rpx solid #2A2A2A;
+}
+
+.market-label {
+  display: block;
+  font-size: 22rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+}
+
+.market-value {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+/* 能力值行 */
+.ability-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(30, 30, 30, 0.8);
+  border-radius: 16rpx;
+  padding: 24rpx;
+  border: 1rpx solid #2A2A2A;
+}
+
+.ability-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ability-label {
+  font-size: 22rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+}
+
+.ability-value {
+  font-size: 48rpx;
+  font-weight: 700;
+  font-family: 'DIN Condensed', 'Oswald', sans-serif;
+}
+
+.ability-value.ca {
+  color: #FFB800;
+}
+
+.ability-value.pa {
+  color: #00D9FF;
+}
+
+.ability-value.potential {
+  color: #00E676;
+  text-shadow: 0 0 20rpx rgba(0, 230, 118, 0.8);
+}
+
+.ability-divider {
+  width: 1rpx;
+  height: 60rpx;
+  background-color: #2A2A2A;
+}
+
+/* ==================== Section 2: 雷达图（免费） ==================== */
+.radar-section {
+  padding: 32rpx;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.section-badge {
+  font-size: 20rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 8rpx;
+  font-weight: 500;
+}
+
+.section-badge.free {
+  background-color: rgba(0, 230, 118, 0.15);
+  color: #00E676;
+  border: 1rpx solid rgba(0, 230, 118, 0.3);
+}
+
+.section-badge.locked {
+  background-color: rgba(255, 82, 82, 0.15);
+  color: #FF5252;
+  border: 1rpx solid rgba(255, 82, 82, 0.3);
+}
+
+.section-badge.unlocked {
+  background-color: rgba(0, 230, 118, 0.15);
+  color: #00E676;
+  border: 1rpx solid rgba(0, 230, 118, 0.3);
+}
+
+/* Canvas 雷达图 */
+.radar-container {
+  background-color: #1E1E1E;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  border: 1rpx solid #2A2A2A;
+}
+
+.radar-canvas {
+  width: 100%;
+  height: 500rpx;
+}
+
+/* 详细属性条 */
+.attributes-detail {
+  background-color: #1E1E1E;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  border: 1rpx solid #2A2A2A;
+}
+
+.attr-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.attr-item:last-child {
+  margin-bottom: 0;
+}
+
+.attr-label {
+  width: 80rpx;
+  font-size: 24rpx;
+  color: #B0B0B0;
+}
+
+.attr-bar {
+  flex: 1;
+  height: 16rpx;
+  background-color: #2A2A2A;
+  border-radius: 8rpx;
+  margin: 0 16rpx;
+  overflow: hidden;
+}
+
+.attr-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00E676 0%, #00F260 100%);
+  border-radius: 8rpx;
+  transition: width 0.3s;
+}
+
+.attr-value {
+  width: 60rpx;
+  text-align: right;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #00E676;
+  font-family: 'DIN Condensed', 'Oswald', sans-serif;
+}
+
+/* ==================== Section 3: 实时动态（需解锁） ==================== */
+.realtime-section {
+  padding: 32rpx;
+}
+
+/* 锁定状态 */
+.realtime-content {
+  position: relative;
+  min-height: 400rpx;
+}
+
+.realtime-content.locked {
+  filter: blur(20px);
+}
+
+.blur-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(20px);
+  background-color: rgba(18, 18, 18, 0.5);
+  border-radius: 16rpx;
+}
+
+.unlock-card {
+  background: linear-gradient(135deg, #00E676 0%, #00D9FF 100%);
+  padding: 48rpx 64rpx;
+  border-radius: 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 16rpx 48rpx rgba(0, 230, 118, 0.4);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 16rpx 48rpx rgba(0, 230, 118, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 20rpx 60rpx rgba(0, 230, 118, 0.6);
+  }
+}
+
+.unlock-icon {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+
+.unlock-title {
+  font-size: 32rpx;
+  color: #FFFFFF;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.unlock-subtitle {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 预览内容（模糊） */
+.realtime-preview {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16rpx;
+}
+
+.stat-card {
+  background-color: #1E1E1E;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  text-align: center;
+  border: 1rpx solid #2A2A2A;
+}
+
+.stat-card-label {
+  display: block;
+  font-size: 22rpx;
+  color: #666666;
+  margin-bottom: 12rpx;
+}
+
+.stat-card-value {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+  font-family: 'DIN Condensed', 'Oswald', sans-serif;
+}
+
+/* 解锁状态 */
+.realtime-content-unlocked {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20rpx);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+}
+
+.stat-card-large {
+  background-color: #1E1E1E;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  text-align: center;
+  border: 1rpx solid #2A2A2A;
+}
+
+.stat-card-large .stat-card-value {
+  color: #00E676;
+}
+
+.stat-card-large .stat-card-value.highlight {
+  font-size: 56rpx;
+  text-shadow: 0 0 20rpx rgba(0, 230, 118, 0.6);
+}
+
+.stat-card-hint {
+  display: block;
+  font-size: 20rpx;
+  color: #666666;
+  margin-top: 8rpx;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1E1E1E;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  border: 1rpx solid #2A2A2A;
+}
+
+.status-label {
+  font-size: 26rpx;
+  color: #B0B0B0;
+}
+
+.status-value {
+  font-size: 28rpx;
+  font-weight: 600;
+  padding: 8rpx 20rpx;
+  border-radius: 8rpx;
+}
+
+.status-value.starter {
+  background-color: rgba(0, 230, 118, 0.15);
+  color: #00E676;
+}
+
+.status-value.substitute {
+  background-color: rgba(136, 136, 136, 0.15);
+  color: #888888;
+}
+
+.update-time {
+  text-align: center;
+  font-size: 22rpx;
+  color: #666666;
+}
+
+/* ==================== 标签云 ==================== */
+.tags-section {
+  padding: 32rpx;
+}
+
+.tags-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.tag-item {
+  font-size: 22rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  background-color: rgba(0, 230, 118, 0.1);
+  color: #00E676;
+  border: 1rpx solid rgba(0, 230, 118, 0.2);
+}
+
+/* ==================== 底部操作栏 ==================== */
+.action-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24rpx 32rpx;
+  padding-bottom: calc(24rpx + env(safe-area-inset-bottom));
+  background-color: #1E1E1E;
+  border-top: 1rpx solid #2A2A2A;
+  display: flex;
+  justify-content: center;
+  z-index: 100;
+}
+
+.favorite-button {
+  flex: 1;
+  max-width: 600rpx;
+  height: 88rpx;
+  border-radius: 44rpx;
+  background: linear-gradient(135deg, #2A2A2A 0%, #1E1E1E 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.3);
+  transition: all 0.3s;
+  border: 2rpx solid #424242;
+}
+
+.favorite-button:active {
+  transform: scale(0.95);
+}
+
+.favorite-button.favorited {
+  background: linear-gradient(135deg, #00E676 0%, #00D9FF 100%);
+  border-color: #00E676;
+  box-shadow: 0 4rpx 16rpx rgba(0, 230, 118, 0.4);
+}
+
+.favorite-icon {
+  font-size: 40rpx;
+  color: #FFFFFF;
+  margin-right: 12rpx;
+}
+
+.favorite-text {
+  font-size: 28rpx;
+  color: #FFFFFF;
+  font-weight: 600;
+}

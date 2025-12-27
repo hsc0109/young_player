@@ -1,0 +1,191 @@
+/* pages/watchlist/index.wxss */
+.container {
+  min-height: 100vh;
+  background-color: #111111;
+  padding: 24rpx 32rpx;
+}
+
+/* 周报 Banner */
+.weekly-banner {
+  background: linear-gradient(135deg, #1F1F1F 0%, #2A2A2A 100%);
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 32rpx;
+  display: flex;
+  align-items: center;
+  border: 1rpx solid #00F260;
+}
+
+.banner-icon {
+  font-size: 48rpx;
+  margin-right: 24rpx;
+}
+
+.banner-text {
+  flex: 1;
+  font-size: 26rpx;
+  color: #FFFFFF;
+  line-height: 1.6;
+}
+
+.highlight-green {
+  color: #00F260;
+  font-weight: 600;
+}
+
+.highlight-red {
+  color: #FF3366;
+  font-weight: 600;
+}
+
+/* 球员列表 */
+.favorite-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.player-card {
+  display: flex;
+  align-items: center;
+  background-color: #1F1F1F;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.player-card:active {
+  transform: scale(0.98);
+  box-shadow: 0 4rpx 16rpx rgba(0, 242, 96, 0.1);
+}
+
+/* 左侧头像 */
+.player-avatar-section {
+  margin-right: 24rpx;
+}
+
+.player-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  background-color: #2A2A2A;
+}
+
+/* 中间信息区 */
+.player-info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.player-name-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.player-name {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-right: 12rpx;
+}
+
+.player-age {
+  font-size: 24rpx;
+  color: #888888;
+}
+
+.player-meta-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.player-position {
+  font-size: 24rpx;
+  color: #00F260;
+  background-color: rgba(0, 242, 96, 0.1);
+  padding: 4rpx 12rpx;
+  border-radius: 6rpx;
+  margin-right: 12rpx;
+}
+
+.player-club {
+  font-size: 24rpx;
+  color: #888888;
+}
+
+.player-stats-row {
+  display: flex;
+  gap: 16rpx;
+}
+
+.stat-mini {
+  font-size: 22rpx;
+  color: #888888;
+}
+
+/* 右侧状态 */
+.player-status-section {
+  display: flex;
+  align-items: center;
+}
+
+.status-badge {
+  font-size: 24rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  font-weight: 600;
+}
+
+.status-starter {
+  color: #00F260;
+  background-color: rgba(0, 242, 96, 0.15);
+}
+
+.status-substitute {
+  color: #888888;
+  background-color: rgba(136, 136, 136, 0.15);
+}
+
+.status-injured {
+  color: #FF3366;
+  background-color: rgba(255, 51, 102, 0.15);
+}
+
+/* 空状态 */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 200rpx 0;
+}
+
+.empty-state-icon {
+  font-size: 120rpx;
+  margin-bottom: 32rpx;
+}
+
+.empty-state-text {
+  font-size: 32rpx;
+  color: #FFFFFF;
+  margin-bottom: 16rpx;
+}
+
+.empty-state-hint {
+  font-size: 28rpx;
+  color: #888888;
+}
+
+/* 加载状态 */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 200rpx 0;
+  color: #888888;
+  font-size: 28rpx;
+}

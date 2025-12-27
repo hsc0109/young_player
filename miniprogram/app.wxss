@@ -1,0 +1,420 @@
+/**app.wxss**/
+/**
+ * 足坛新星雷达 - 全局样式
+ * Wonderkids Radar - Global Styles
+ */
+
+/* ==================== 页面基础样式 ==================== */
+page {
+  background: #121212;
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background: #121212;
+}
+
+/* ==================== 颜色工具类 ==================== */
+/* 背景色 - 暗黑数据风 */
+.bg-primary {
+  background-color: #121212;
+}
+
+.bg-secondary {
+  background-color: #1E1E1E;
+}
+
+.bg-card {
+  background-color: #1E1E1E;
+}
+
+/* 主题色 - 霓虹绿/警告红 */
+.color-primary {
+  color: #00E676;
+}
+
+.color-secondary {
+  color: #FF5252;
+}
+
+.bg-primary-color {
+  background-color: #00E676;
+}
+
+.bg-secondary-color {
+  background-color: #FF5252;
+}
+
+/* 文本色 */
+.text-primary {
+  color: rgba(255, 255, 255, 1);
+}
+
+.text-secondary {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.text-tertiary {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* 状态色 */
+.text-success {
+  color: #00F260;
+}
+
+.text-warning {
+  color: #FF3366;
+}
+
+.text-info {
+  color: #888888;
+}
+
+/* ==================== 字体工具类 ==================== */
+.font-xlarge {
+  font-size: 36rpx;
+}
+
+.font-large {
+  font-size: 32rpx;
+}
+
+.font-title {
+  font-size: 28rpx;
+}
+
+.font-subtitle {
+  font-size: 24rpx;
+}
+
+.font-body {
+  font-size: 28rpx;
+}
+
+.font-caption {
+  font-size: 24rpx;
+}
+
+.font-small {
+  font-size: 20rpx;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-regular {
+  font-weight: 400;
+}
+
+/* ==================== 间距工具类 ==================== */
+.p-xs { padding: 8rpx; }
+.p-sm { padding: 16rpx; }
+.p-md { padding: 24rpx; }
+.p-lg { padding: 32rpx; }
+.p-xl { padding: 48rpx; }
+
+.pt-xs { padding-top: 8rpx; }
+.pt-sm { padding-top: 16rpx; }
+.pt-md { padding-top: 24rpx; }
+.pt-lg { padding-top: 32rpx; }
+.pt-xl { padding-top: 48rpx; }
+
+.pb-xs { padding-bottom: 8rpx; }
+.pb-sm { padding-bottom: 16rpx; }
+.pb-md { padding-bottom: 24rpx; }
+.pb-lg { padding-bottom: 32rpx; }
+.pb-xl { padding-bottom: 48rpx; }
+
+.pl-xs { padding-left: 8rpx; }
+.pl-sm { padding-left: 16rpx; }
+.pl-md { padding-left: 24rpx; }
+.pl-lg { padding-left: 32rpx; }
+.pl-xl { padding-left: 48rpx; }
+
+.pr-xs { padding-right: 8rpx; }
+.pr-sm { padding-right: 16rpx; }
+.pr-md { padding-right: 24rpx; }
+.pr-lg { padding-right: 32rpx; }
+.pr-xl { padding-right: 48rpx; }
+
+.m-xs { margin: 8rpx; }
+.m-sm { margin: 16rpx; }
+.m-md { margin: 24rpx; }
+.m-lg { margin: 32rpx; }
+.m-xl { margin: 48rpx; }
+
+.mt-xs { margin-top: 8rpx; }
+.mt-sm { margin-top: 16rpx; }
+.mt-md { margin-top: 24rpx; }
+.mt-lg { margin-top: 32rpx; }
+.mt-xl { margin-top: 48rpx; }
+
+.mb-xs { margin-bottom: 8rpx; }
+.mb-sm { margin-bottom: 16rpx; }
+.mb-md { margin-bottom: 24rpx; }
+.mb-lg { margin-bottom: 32rpx; }
+.mb-xl { margin-bottom: 48rpx; }
+
+.ml-xs { margin-left: 8rpx; }
+.ml-sm { margin-left: 16rpx; }
+.ml-md { margin-left: 24rpx; }
+.ml-lg { margin-left: 32rpx; }
+.ml-xl { margin-left: 48rpx; }
+
+.mr-xs { margin-right: 8rpx; }
+.mr-sm { margin-right: 16rpx; }
+.mr-md { margin-right: 24rpx; }
+.mr-lg { margin-right: 32rpx; }
+.mr-xl { margin-right: 48rpx; }
+
+/* ==================== 布局工具类 ==================== */
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-around {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.flex-start {
+  display: flex;
+  align-items: flex-start;
+}
+
+.flex-end {
+  display: flex;
+  align-items: flex-end;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+/* ==================== 圆角工具类 ==================== */
+.radius-sm {
+  border-radius: 8rpx;
+}
+
+.radius-md {
+  border-radius: 16rpx;
+}
+
+.radius-lg {
+  border-radius: 24rpx;
+}
+
+.radius-round {
+  border-radius: 999rpx;
+}
+
+.radius-circle {
+  border-radius: 50%;
+}
+
+/* ==================== 按钮重置 ==================== */
+button {
+  background: initial;
+  border: none;
+  padding: 0;
+  margin: 0;
+  line-height: inherit;
+}
+
+button:focus {
+  outline: 0;
+}
+
+button::after {
+  border: none;
+}
+
+/* ==================== 卡片样式 ==================== */
+.card {
+  background-color: #1E1E1E;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin: 16rpx 0;
+}
+
+.card-shadow {
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.3);
+}
+
+/* ==================== 分割线 ==================== */
+.divider {
+  height: 1rpx;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 16rpx 0;
+}
+
+/* ==================== 徽章/标签 ==================== */
+.badge {
+  display: inline-block;
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+  font-size: 20rpx;
+  font-weight: 500;
+}
+
+.badge-primary {
+  background-color: rgba(0, 230, 118, 0.15);
+  color: #00E676;
+}
+
+.badge-secondary {
+  background-color: rgba(255, 82, 82, 0.15);
+  color: #FF5252;
+}
+
+.badge-info {
+  background-color: rgba(136, 136, 136, 0.15);
+  color: #888888;
+}
+
+/* ==================== 加载状态 ==================== */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48rpx;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* ==================== 空状态 ==================== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 96rpx 32rpx;
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+}
+
+.empty-state-icon {
+  font-size: 96rpx;
+  margin-bottom: 24rpx;
+  opacity: 0.3;
+}
+
+.empty-state-text {
+  font-size: 28rpx;
+  margin-bottom: 16rpx;
+}
+
+.empty-state-hint {
+  font-size: 24rpx;
+  opacity: 0.6;
+}
+
+/* ==================== 通用动画 ==================== */
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20rpx);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ==================== 文本工具类 ==================== */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.text-line-clamp-3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

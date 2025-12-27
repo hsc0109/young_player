@@ -1,0 +1,142 @@
+<!--index.wxml-->
+<!--球员列表页 - Player List Page-->
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <view class="search-input-wrapper">
+      <text class="search-icon">🔍</text>
+      <input 
+        class="search-input" 
+        type="text" 
+        placeholder="搜索球员或俱乐部"
+        value="{{searchKey}}"
+        bindinput="onSearchInput"
+        bindconfirm="onSearchConfirm"
+        placeholder-class="search-placeholder"
+      />
+      <text class="search-clear" wx:if="{{searchKey}}" bindtap="onSearchClear">✕</text>
+    </view>
+  </view>
+
+  <!-- 顶部标签栏 -->
+  <view class="tabs">
+    <view 
+      class="tab-item {{activeTab === 'potential' ? 'active' : ''}}"
+      bindtap="onTabChange"
+      data-tab="potential"
+    >
+      <text class="tab-text">潜力榜</text>
+      <text class="tab-icon" wx:if="{{activeTab === 'potential'}}">⚡</text>
+    </view>
+    <view 
+      class="tab-item {{activeTab === 'value' ? 'active' : ''}}"
+      bindtap="onTabChange"
+      data-tab="value"
+    >
+      <text class="tab-text">身价榜</text>
+      <text class="tab-icon" wx:if="{{activeTab === 'value'}}">💰</text>
+    </view>
+    <view 
+      class="tab-item {{activeTab === 'age' ? 'active' : ''}}"
+      bindtap="onTabChange"
+      data-tab="age"
+    >
+      <text class="tab-text">年龄榜</text>
+      <text class="tab-icon" wx:if="{{activeTab === 'age'}}">🎂</text>
+    </view>
+  </view>
+
+  <!-- 球员列表 -->
+  <scroll-view 
+    class="player-list"
+    scroll-y
+    refresher-enabled
+    refresher-triggered="{{refreshing}}"
+    bindrefresherrefresh="onPullDownRefresh"
+    bindscrolltolower="onReachBottom"
+  >
+    <!-- 加载中 -->
+    <view class="loading" wx:if="{{loading && playerList.length === 0}}">
+      <text>⚽ 加载中...</text>
+    </view>
+
+    <!-- 空状态 -->
+    <view class="empty-state" wx:elif="{{!loading && playerList.length === 0}}">
+      <view class="empty-state-icon">⚽</view>
+      <view class="empty-state-text">暂无球员数据</view>
+      <view class="empty-state-hint">下拉刷新试试</view>
+    </view>
+
+    <!-- 球员列表 -->
+    <view wx:else class="fade-in">
+      <view 
+        class="player-card" 
+        wx:for="{{playerList}}" 
+        wx:key="_id"
+        data-id="{{item._id}}"
+        bindtap="navigateToDetail"
+      >
+        <!-- 左侧：头像 + 俱乐部 Logo (20%) -->
+        <view class="player-avatar-section">
+          <image 
+            class="player-avatar" 
+            src="{{item.avatarUrl}}" 
+            mode="aspectFill"
+            data-index="{{index}}"
+            data-type="avatar"
+            binderror="onImageError"
+          />
+          <image 
+            class="club-logo-mini" 
+            src="{{item.clubLogoUrl}}" 
+            mode="aspectFit"
+            data-index="{{index}}"
+            data-type="club"
+            binderror="onImageError"
+          />
+        </view>
+
+        <!-- 中间：信息区 (50%) -->
+        <view class="player-info-section">
+          <!-- 第一行：球员姓名 -->
+          <view class="player-name-row">
+            <text class="player-name">{{item.base_info.name}}</text>
+          </view>
+          
+          <!-- 第二行：位置 | 年龄 | 国籍 -->
+          <view class="player-meta-row">
+            <text class="player-position">{{item.positionText}}</text>
+            <text class="player-divider">|</text>
+            <text class="player-age">{{item.base_info.age}}岁</text>
+            <text class="player-divider">|</text>
+            <text class="player-nation">{{item.base_info.nation}}</text>
+          </view>
+          
+          <!-- 第三行：俱乐部 -->
+          <view class="player-club-row">
+            <text class="player-club">{{item.base_info.club}}</text>
+          </view>
+        </view>
+
+        <!-- 右侧：潜力分 (30%) -->
+        <view class="player-score-section">
+          <text class="score-value {{item.game_stats.fm_potential >= 190 ? 'score-legendary' : item.game_stats.fm_potential >= 180 ? 'score-elite' : 'score-high'}}">
+            {{item.game_stats.fm_potential}}
+          </text>
+          <text class="score-label">潜力</text>
+          <view class="score-badge {{item.game_stats.fm_potential >= 190 ? 'badge-legendary' : item.game_stats.fm_potential >= 180 ? 'badge-elite' : 'badge-high'}}">
+            {{item.potentialLabel}}
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 加载更多 -->
+    <view class="load-more" wx:if="{{hasMore && !loading && playerList.length > 0}}">
+      <text class="text-tertiary">上拉加载更多</text>
+    </view>
+    <view class="load-more" wx:elif="{{!hasMore && playerList.length > 0}}">
+      <text class="text-tertiary">━━━ 没有更多了 ━━━</text>
+    </view>
+  </scroll-view>
+</view>

@@ -1,0 +1,5162 @@
+[
+  {
+    "_id": "8153aae5-2767-4ed7-aceb-52d103953593",
+    "base_info": {
+      "name": "Lamine Yamal",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "RW",
+      "age": 17,
+      "height": 180,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 280867,
+      "value_euro": 61445100,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 87,
+      "pa": 100,
+      "fm_potential": 200,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Speedster",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 81,
+      "passing": 90,
+      "dribbling": 88,
+      "defending": 42,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 80,
+      "dribbling": 93,
+      "passing": 89,
+      "technique": 92,
+      "composure": 81,
+      "decisions": 86
+    }
+  },
+  {
+    "_id": "22c7eff4-96c2-41f1-93f4-04b09d000f24",
+    "base_info": {
+      "name": "Bukayo Saka",
+      "club": "Arsenal",
+      "team_id": 42,
+      "nation": "England",
+      "position": "RW",
+      "age": 23,
+      "height": 178,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 250000,
+      "value_euro": 94500000,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 93,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "SetPieceSpecialist",
+        "PenaltyExpert",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Speedster",
+        "Finisher",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Peaked",
+        "Adaptable",
+        "FreekickSpecialist",
+        "LongrangeSpecialist",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 84,
+      "passing": 80,
+      "dribbling": 88,
+      "defending": 64,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 81,
+      "dribbling": 87,
+      "passing": 77,
+      "technique": 87,
+      "composure": 82,
+      "decisions": 84
+    }
+  },
+  {
+    "_id": "28ff77ae-ca41-4ae4-8719-e9ea4645e5f9",
+    "base_info": {
+      "name": "Jude Bellingham",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "England",
+      "position": "CM",
+      "age": 22,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 344735,
+      "value_euro": 89184840,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 93,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Speedster",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "Leader",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Peaked",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 84,
+      "passing": 81,
+      "dribbling": 83,
+      "defending": 74,
+      "physical": 83
+    },
+    "attributes_detail": {
+      "finishing": 88,
+      "dribbling": 87,
+      "passing": 87,
+      "technique": 87,
+      "composure": 88,
+      "decisions": 82
+    }
+  },
+  {
+    "_id": "93d02bff-ee50-40f7-a4c9-82af239067c9",
+    "base_info": {
+      "name": "Endrick",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "Brazil",
+      "position": "ST",
+      "age": 18,
+      "height": 173,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 67408,
+      "value_euro": 28778086,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 100,
+      "fm_potential": 200,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Speedster",
+        "Strong",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 78,
+      "passing": 73,
+      "dribbling": 79,
+      "defending": 45,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 81,
+      "dribbling": 79,
+      "passing": 77,
+      "technique": 83,
+      "composure": 78,
+      "decisions": 71
+    }
+  },
+  {
+    "_id": "0a209fc8-8964-415d-8994-5dc53581c696",
+    "base_info": {
+      "name": "Florian Wirtz",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "Germany",
+      "position": "AM",
+      "age": 22,
+      "height": 177,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 200000,
+      "value_euro": 72000000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 89,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 81,
+      "shooting": 80,
+      "passing": 85,
+      "dribbling": 86,
+      "defending": 59,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 80,
+      "dribbling": 94,
+      "passing": 90,
+      "technique": 97,
+      "composure": 84,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "41d535ff-37de-4791-b16c-cd4c03d747de",
+    "base_info": {
+      "name": "Ayyoub Bouaddi",
+      "club": "LOSC",
+      "team_id": 79,
+      "nation": "France",
+      "position": "DM",
+      "age": 17,
+      "height": 185,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 4486,
+      "value_euro": 4802828,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 75,
+      "pa": 100,
+      "fm_potential": 200,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "Wall",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 51,
+      "passing": 80,
+      "dribbling": 73,
+      "defending": 80,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 55,
+      "dribbling": 76,
+      "passing": 83,
+      "technique": 83,
+      "composure": 71,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "cd190ea1-2d21-4ce8-85cc-6aa5a5ef2423",
+    "base_info": {
+      "name": "Ethan Nwaneri",
+      "club": "Arsenal",
+      "team_id": 42,
+      "nation": "England",
+      "position": "RW",
+      "age": 18,
+      "height": 176,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 60000,
+      "value_euro": 31500000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "BigGamePlayer",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 81,
+      "shooting": 78,
+      "passing": 77,
+      "dribbling": 80,
+      "defending": 47,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 76,
+      "dribbling": 83,
+      "passing": 79,
+      "technique": 81,
+      "composure": 80,
+      "decisions": 73
+    }
+  },
+  {
+    "_id": "3c58edfd-b10b-4ff7-ae31-4d5e48fad744",
+    "base_info": {
+      "name": "Pau Cubarsí",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "CB",
+      "age": 18,
+      "height": 184,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 86420,
+      "value_euro": 37940408,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "Wall",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 58,
+      "passing": 76,
+      "dribbling": 76,
+      "defending": 80,
+      "physical": 77
+    },
+    "attributes_detail": {
+      "finishing": 54,
+      "dribbling": 71,
+      "passing": 85,
+      "technique": 81,
+      "composure": 85,
+      "decisions": 83
+    }
+  },
+  {
+    "_id": "7fd5e02d-2dc2-4cdd-aa75-67eda384e2c5",
+    "base_info": {
+      "name": "Kenan Yıldız",
+      "club": "Juventus",
+      "team_id": 496,
+      "nation": "Türkiye",
+      "position": "LW",
+      "age": 20,
+      "height": 185,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 49193,
+      "value_euro": 35000372,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 81,
+      "shooting": 80,
+      "passing": 77,
+      "dribbling": 82,
+      "defending": 49,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 78,
+      "dribbling": 86,
+      "passing": 82,
+      "technique": 88,
+      "composure": 74,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "16b02b5a-4720-4405-a707-1b65121485d6",
+    "base_info": {
+      "name": "Désiré Doué",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "France",
+      "position": "RW",
+      "age": 20,
+      "height": 181,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 45370,
+      "value_euro": 35155932,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 73,
+      "passing": 80,
+      "dribbling": 83,
+      "defending": 68,
+      "physical": 72
+    },
+    "attributes_detail": {
+      "finishing": 71,
+      "dribbling": 88,
+      "passing": 81,
+      "technique": 86,
+      "composure": 75,
+      "decisions": 71
+    }
+  },
+  {
+    "_id": "1047174a-5e10-4a67-8c25-dd2e877dacfd",
+    "base_info": {
+      "name": "Jamal Musiala",
+      "club": "FC Bayern",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "AM",
+      "age": 22,
+      "height": 184,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 381198,
+      "value_euro": 50556096,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 87,
+      "pa": 94,
+      "fm_potential": 188,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "WellRounded",
+        "Speedster",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 83,
+      "shooting": 81,
+      "passing": 75,
+      "dribbling": 91,
+      "defending": 63,
+      "physical": 71
+    },
+    "attributes_detail": {
+      "finishing": 82,
+      "dribbling": 96,
+      "passing": 82,
+      "technique": 94,
+      "composure": 82,
+      "decisions": 78
+    }
+  },
+  {
+    "_id": "ab271455-db69-45bb-9b4c-130ebdfa773b",
+    "base_info": {
+      "name": "Michael Olise",
+      "club": "FC Bayern",
+      "team_id": null,
+      "nation": "France",
+      "position": "RW",
+      "age": 23,
+      "height": 184,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 223746,
+      "value_euro": 56000596,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 89,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "SetPieceSpecialist",
+        "PenaltyExpert",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 84,
+      "passing": 87,
+      "dribbling": 86,
+      "defending": 57,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 83,
+      "dribbling": 87,
+      "passing": 87,
+      "technique": 90,
+      "composure": 87,
+      "decisions": 84
+    }
+  },
+  {
+    "_id": "a4fa0425-f80f-492b-a06e-55ee9905a824",
+    "base_info": {
+      "name": "Eduardo Camavinga",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "France",
+      "position": "DM",
+      "age": 22,
+      "height": 185,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 137562,
+      "value_euro": 64875136,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 88,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Speedster",
+        "Strong",
+        "Wall",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 86,
+      "shooting": 70,
+      "passing": 78,
+      "dribbling": 81,
+      "defending": 82,
+      "physical": 86
+    },
+    "attributes_detail": {
+      "finishing": 66,
+      "dribbling": 76,
+      "passing": 81,
+      "technique": 83,
+      "composure": 78,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "8a0f8014-9c9b-4675-bb72-8ddf2cab4076",
+    "base_info": {
+      "name": "Pedri",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "CM",
+      "age": 22,
+      "height": 174,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 207409,
+      "value_euro": 75736920,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 91,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "WellRounded",
+        "Playmaker",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Peaked",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 72,
+      "passing": 89,
+      "dribbling": 84,
+      "defending": 68,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 71,
+      "dribbling": 87,
+      "passing": 93,
+      "technique": 92,
+      "composure": 84,
+      "decisions": 85
+    }
+  },
+  {
+    "_id": "6cee76b9-4136-4839-8263-d3d2b6741c46",
+    "base_info": {
+      "name": "Franco Mastantuono",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "Argentina",
+      "position": "RW",
+      "age": 17,
+      "height": 178,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 67123,
+      "value_euro": 4044487,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 73,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "Adaptable",
+        "FreekickSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 74,
+      "passing": 76,
+      "dribbling": 81,
+      "defending": 53,
+      "physical": 62
+    },
+    "attributes_detail": {
+      "finishing": 72,
+      "dribbling": 87,
+      "passing": 75,
+      "technique": 85,
+      "composure": 72,
+      "decisions": 66
+    }
+  },
+  {
+    "_id": "9694c059-d240-4099-b5c8-a4caf54e0eeb",
+    "base_info": {
+      "name": "Rodrigo Mora",
+      "club": "FC Porto",
+      "team_id": null,
+      "nation": "Portugal",
+      "position": "LW",
+      "age": 18,
+      "height": 168,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 18580,
+      "value_euro": 54445024,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 75,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Speedster",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 74,
+      "passing": 75,
+      "dribbling": 83,
+      "defending": 48,
+      "physical": 56
+    },
+    "attributes_detail": {
+      "finishing": 75,
+      "dribbling": 85,
+      "passing": 72,
+      "technique": 82,
+      "composure": 72,
+      "decisions": 67
+    }
+  },
+  {
+    "_id": "670fd978-98da-4c70-b654-d15e1b28d1c8",
+    "base_info": {
+      "name": "Lucas Bergvall",
+      "club": "Tottenham",
+      "team_id": 47,
+      "nation": "Sweden",
+      "position": "AM",
+      "age": 19,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 50000,
+      "value_euro": 29925000,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "Strong",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "FreekickSpecialist",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 58,
+      "passing": 76,
+      "dribbling": 70,
+      "defending": 54,
+      "physical": 81
+    },
+    "attributes_detail": {
+      "finishing": 54,
+      "dribbling": 81,
+      "passing": 92,
+      "technique": 89,
+      "composure": 85,
+      "decisions": 73
+    }
+  },
+  {
+    "_id": "1af0df7a-8806-4658-95e1-7cab02c4177a",
+    "base_info": {
+      "name": "Leny Yoro",
+      "club": "Man Utd",
+      "team_id": null,
+      "nation": "France",
+      "position": "CB",
+      "age": 19,
+      "height": 190,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 113000,
+      "value_euro": 29565000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 96,
+      "fm_potential": 192,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "Speedster",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 52,
+      "passing": 62,
+      "dribbling": 75,
+      "defending": 76,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 44,
+      "dribbling": 72,
+      "passing": 76,
+      "technique": 77,
+      "composure": 80,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "a3f4576d-9e0b-43d7-9150-69ee5bbae67f",
+    "base_info": {
+      "name": "Nico Paz",
+      "club": "Como",
+      "team_id": null,
+      "nation": "Argentina",
+      "position": "AM",
+      "age": 20,
+      "height": 186,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 15456,
+      "value_euro": 22166902,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 78,
+      "passing": 81,
+      "dribbling": 80,
+      "defending": 49,
+      "physical": 66
+    },
+    "attributes_detail": {
+      "finishing": 77,
+      "dribbling": 89,
+      "passing": 84,
+      "technique": 89,
+      "composure": 80,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "dd937dfb-4154-4e09-ad7f-12b42dae5aa2",
+    "base_info": {
+      "name": "Myles Lewis-Skelly",
+      "club": "Arsenal",
+      "team_id": 42,
+      "nation": "England",
+      "position": "LB",
+      "age": 18,
+      "height": 178,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 70000,
+      "value_euro": 32512500,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 92,
+      "fm_potential": 184,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "Strong",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 62,
+      "passing": 77,
+      "dribbling": 86,
+      "defending": 68,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 58,
+      "dribbling": 82,
+      "passing": 80,
+      "technique": 83,
+      "composure": 79,
+      "decisions": 73
+    }
+  },
+  {
+    "_id": "0ad23363-0bc9-4f7c-bd34-dae7725aef20",
+    "base_info": {
+      "name": "Moisés Caicedo",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "Ecuador",
+      "position": "DM",
+      "age": 23,
+      "height": 178,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 140000,
+      "value_euro": 61987500,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 87,
+      "pa": 94,
+      "fm_potential": 188,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Smart",
+        "Wall",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 70,
+      "passing": 72,
+      "dribbling": 78,
+      "defending": 83,
+      "physical": 84
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 78,
+      "passing": 81,
+      "technique": 80,
+      "composure": 83,
+      "decisions": 86
+    }
+  },
+  {
+    "_id": "ae18b8f3-58b4-4388-a572-2ccb7ae2ae12",
+    "base_info": {
+      "name": "Nuno Mendes",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "Portugal",
+      "position": "LB",
+      "age": 23,
+      "height": 176,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 127636,
+      "value_euro": 38675412,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 87,
+      "pa": 91,
+      "fm_potential": 182,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "WellRounded",
+        "Speedster",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "Adaptable"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 91,
+      "shooting": 66,
+      "passing": 79,
+      "dribbling": 81,
+      "defending": 76,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 66,
+      "dribbling": 82,
+      "passing": 80,
+      "technique": 78,
+      "composure": 81,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "c3fdb63b-db5f-4c78-b313-cc9dfbf02357",
+    "base_info": {
+      "name": "Dean Huijsen",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "Spain",
+      "position": "CB",
+      "age": 20,
+      "height": 195,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 149164,
+      "value_euro": 28000298,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 91,
+      "fm_potential": 182,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "EliteMentality",
+        "TwoFooted",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 75,
+      "shooting": 56,
+      "passing": 69,
+      "dribbling": 72,
+      "defending": 79,
+      "physical": 73
+    },
+    "attributes_detail": {
+      "finishing": 55,
+      "dribbling": 69,
+      "passing": 82,
+      "technique": 79,
+      "composure": 87,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "83d0056b-f313-45d3-a929-e3d1e60b2aac",
+    "base_info": {
+      "name": "Bradley Barcola",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "France",
+      "position": "LW",
+      "age": 22,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 109687,
+      "value_euro": 37800404,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 84,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "HighPotential",
+        "ElitePotential",
+        "Speedster",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 88,
+      "shooting": 76,
+      "passing": 77,
+      "dribbling": 84,
+      "defending": 47,
+      "physical": 69
+    },
+    "attributes_detail": {
+      "finishing": 77,
+      "dribbling": 86,
+      "passing": 80,
+      "technique": 86,
+      "composure": 72,
+      "decisions": 71
+    }
+  },
+  {
+    "_id": "1415fd0e-0e8b-4939-b0f3-2ff085b348cd",
+    "base_info": {
+      "name": "Arda Güler",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "Türkiye",
+      "position": "AM",
+      "age": 20,
+      "height": 175,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 89498,
+      "value_euro": 30333656,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "Playmaker",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 82,
+      "passing": 84,
+      "dribbling": 80,
+      "defending": 48,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 78,
+      "dribbling": 80,
+      "passing": 84,
+      "technique": 93,
+      "composure": 77,
+      "decisions": 78
+    }
+  },
+  {
+    "_id": "0eb85d8a-b352-483c-9d82-6717c4e955e4",
+    "base_info": {
+      "name": "João Neves",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "Portugal",
+      "position": "DM",
+      "age": 20,
+      "height": 174,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 151070,
+      "value_euro": 34654256,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "Wonderkid",
+        "Smart",
+        "WellRounded",
+        "Playmaker",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 71,
+      "passing": 78,
+      "dribbling": 82,
+      "defending": 76,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 71,
+      "dribbling": 82,
+      "passing": 81,
+      "technique": 78,
+      "composure": 82,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "c89537b5-0f69-4c73-8d40-785e8717360f",
+    "base_info": {
+      "name": "Cole Palmer",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "England",
+      "position": "RW",
+      "age": 23,
+      "height": 189,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 130000,
+      "value_euro": 72000000,
+      "release_clause": 0,
+      "contract_end": "2033"
+    },
+    "game_stats": {
+      "ca": 90,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "ElitePotential",
+        "SetPieceSpecialist",
+        "PenaltyExpert",
+        "Smart",
+        "Speedster",
+        "Playmaker",
+        "Finisher",
+        "Mercurial",
+        "TwoFooted",
+        "Peaked",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 86,
+      "passing": 84,
+      "dribbling": 86,
+      "defending": 52,
+      "physical": 73
+    },
+    "attributes_detail": {
+      "finishing": 90,
+      "dribbling": 88,
+      "passing": 81,
+      "technique": 92,
+      "composure": 98,
+      "decisions": 93
+    }
+  },
+  {
+    "_id": "bdac82d8-572c-4075-9d9c-61b28c2ca9af",
+    "base_info": {
+      "name": "Saba Kharebashvili",
+      "club": "Dinamo Tb.",
+      "team_id": null,
+      "nation": "Georgia",
+      "position": "LB",
+      "age": 16,
+      "height": 184,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 55,
+      "value_euro": 918000,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 68,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "Adaptable",
+        "UnderratedGem",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 39,
+      "passing": 79,
+      "dribbling": 69,
+      "defending": 71,
+      "physical": 68
+    },
+    "attributes_detail": {
+      "finishing": 36,
+      "dribbling": 68,
+      "passing": 83,
+      "technique": 76,
+      "composure": 77,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "e1c3b356-18d0-4c55-a15f-cceeb434a508",
+    "base_info": {
+      "name": "Ben Gannon Doak",
+      "club": "Bournemouth",
+      "team_id": 35,
+      "nation": "Scotland",
+      "position": "RW",
+      "age": 19,
+      "height": 176,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 40000,
+      "value_euro": 22050000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 76,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 83,
+      "shooting": 61,
+      "passing": 76,
+      "dribbling": 83,
+      "defending": 43,
+      "physical": 66
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 88,
+      "passing": 76,
+      "technique": 78,
+      "composure": 75,
+      "decisions": 72
+    }
+  },
+  {
+    "_id": "5622b1d9-8511-4ff6-9f2a-306e0f820e3c",
+    "base_info": {
+      "name": "Nathan De Cat",
+      "club": "RSC Anderlecht",
+      "team_id": null,
+      "nation": "Belgium",
+      "position": "DM",
+      "age": 16,
+      "height": 192,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 3894,
+      "value_euro": 221667,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 70,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 71,
+      "shooting": 55,
+      "passing": 72,
+      "dribbling": 70,
+      "defending": 72,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 54,
+      "dribbling": 66,
+      "passing": 74,
+      "technique": 69,
+      "composure": 80,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "3e34cd66-4e6a-42ed-a978-6120fdc10e37",
+    "base_info": {
+      "name": "Jeremy Monga",
+      "club": "Leicester",
+      "team_id": 46,
+      "nation": "England",
+      "position": "LW",
+      "age": 15,
+      "height": 176,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 305,
+      "value_euro": 11520000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 72,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 83,
+      "shooting": 64,
+      "passing": 60,
+      "dribbling": 81,
+      "defending": 36,
+      "physical": 62
+    },
+    "attributes_detail": {
+      "finishing": 70,
+      "dribbling": 84,
+      "passing": 59,
+      "technique": 72,
+      "composure": 68,
+      "decisions": 68
+    }
+  },
+  {
+    "_id": "3649be1d-7eac-4614-812d-5e45679fceb8",
+    "base_info": {
+      "name": "Dastan Satpayev",
+      "club": "Qairat",
+      "team_id": null,
+      "nation": "Kazakhstan",
+      "position": "ST",
+      "age": 16,
+      "height": 176,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 55,
+      "value_euro": 719451,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 70,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "PenaltyExpert",
+        "BigGamePlayer",
+        "GoodValue",
+        "Bargain",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 77,
+      "shooting": 72,
+      "passing": 67,
+      "dribbling": 73,
+      "defending": 37,
+      "physical": 64
+    },
+    "attributes_detail": {
+      "finishing": 79,
+      "dribbling": 71,
+      "passing": 73,
+      "technique": 74,
+      "composure": 78,
+      "decisions": 67
+    }
+  },
+  {
+    "_id": "9a46b8e4-b6b9-4ed2-b1a7-b41d552977ae",
+    "base_info": {
+      "name": "Giovanni Leoni",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "Italy",
+      "position": "CB",
+      "age": 18,
+      "height": 195,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 50000,
+      "value_euro": 11340000,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 73,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 75,
+      "shooting": 44,
+      "passing": 56,
+      "dribbling": 68,
+      "defending": 77,
+      "physical": 79
+    },
+    "attributes_detail": {
+      "finishing": 45,
+      "dribbling": 49,
+      "passing": 70,
+      "technique": 70,
+      "composure": 66,
+      "decisions": 73
+    }
+  },
+  {
+    "_id": "f438fb03-09ad-4719-ad19-344a40b6902a",
+    "base_info": {
+      "name": "Rio Ngumoha",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "England",
+      "position": "LW",
+      "age": 16,
+      "height": 177,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 305,
+      "value_euro": 14760000,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 73,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 68,
+      "passing": 76,
+      "dribbling": 88,
+      "defending": 32,
+      "physical": 54
+    },
+    "attributes_detail": {
+      "finishing": 66,
+      "dribbling": 92,
+      "passing": 76,
+      "technique": 83,
+      "composure": 71,
+      "decisions": 66
+    }
+  },
+  {
+    "_id": "129c3bad-7901-4828-9873-8ee71ca0d27b",
+    "base_info": {
+      "name": "Marc Bernal",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "CM",
+      "age": 18,
+      "height": 193,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 14950,
+      "value_euro": 4433380,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 73,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Playmaker",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 70,
+      "shooting": 69,
+      "passing": 70,
+      "dribbling": 73,
+      "defending": 72,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 67,
+      "dribbling": 71,
+      "passing": 78,
+      "technique": 79,
+      "composure": 83,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "8aa943a2-3cf3-4e43-a096-77879c1b001c",
+    "base_info": {
+      "name": "Gilberto Mora",
+      "club": "Tijuana",
+      "team_id": null,
+      "nation": "Mexico",
+      "position": "AM",
+      "age": 16,
+      "height": 168,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 55,
+      "value_euro": 2198655,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 72,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "GoodValue",
+        "Bargain",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 73,
+      "shooting": 72,
+      "passing": 79,
+      "dribbling": 80,
+      "defending": 37,
+      "physical": 54
+    },
+    "attributes_detail": {
+      "finishing": 73,
+      "dribbling": 79,
+      "passing": 80,
+      "technique": 85,
+      "composure": 72,
+      "decisions": 78
+    }
+  },
+  {
+    "_id": "fa2bae1f-dff9-45e8-87a8-7f8426af55cf",
+    "base_info": {
+      "name": "Assane Diao",
+      "club": "Como",
+      "team_id": null,
+      "nation": "Senegal",
+      "position": "RW",
+      "age": 19,
+      "height": 185,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 15456,
+      "value_euro": 11666791,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 74,
+      "passing": 68,
+      "dribbling": 81,
+      "defending": 45,
+      "physical": 74
+    },
+    "attributes_detail": {
+      "finishing": 82,
+      "dribbling": 80,
+      "passing": 74,
+      "technique": 75,
+      "composure": 82,
+      "decisions": 68
+    }
+  },
+  {
+    "_id": "1f361b6c-e8f2-4db0-9e29-0392461e2236",
+    "base_info": {
+      "name": "Jorrel Hato",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "Netherlands",
+      "position": "LB",
+      "age": 19,
+      "height": 182,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 100000,
+      "value_euro": 29565000,
+      "release_clause": 0,
+      "contract_end": "2032"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 60,
+      "passing": 72,
+      "dribbling": 77,
+      "defending": 77,
+      "physical": 77
+    },
+    "attributes_detail": {
+      "finishing": 47,
+      "dribbling": 67,
+      "passing": 73,
+      "technique": 79,
+      "composure": 71,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "9659e8ac-c378-4c1e-8c51-cf2d0f9882a1",
+    "base_info": {
+      "name": "Luka Vušković",
+      "club": "Tottenham",
+      "team_id": 47,
+      "nation": "Croatia",
+      "position": "CB",
+      "age": 18,
+      "height": 193,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 12000,
+      "value_euro": 16200000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 73,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Strong",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 68,
+      "passing": 66,
+      "dribbling": 72,
+      "defending": 74,
+      "physical": 77
+    },
+    "attributes_detail": {
+      "finishing": 65,
+      "dribbling": 72,
+      "passing": 72,
+      "technique": 73,
+      "composure": 73,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "b615446e-ebd4-4ab7-b63d-76d6f92f07c5",
+    "base_info": {
+      "name": "Can Uzun",
+      "club": "Eintracht Frankfurt",
+      "team_id": 169,
+      "nation": "Türkiye",
+      "position": "AM",
+      "age": 19,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 24860,
+      "value_euro": 10111219,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 69,
+      "shooting": 83,
+      "passing": 77,
+      "dribbling": 79,
+      "defending": 50,
+      "physical": 68
+    },
+    "attributes_detail": {
+      "finishing": 82,
+      "dribbling": 84,
+      "passing": 78,
+      "technique": 89,
+      "composure": 77,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "b243c9e0-621d-4e82-a598-631fe8801b2b",
+    "base_info": {
+      "name": "Geovany Quenda",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "Portugal",
+      "position": "RM",
+      "age": 18,
+      "height": 178,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 60000,
+      "value_euro": 32490000,
+      "release_clause": 0,
+      "contract_end": "2032"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 83,
+      "shooting": 64,
+      "passing": 78,
+      "dribbling": 82,
+      "defending": 49,
+      "physical": 68
+    },
+    "attributes_detail": {
+      "finishing": 54,
+      "dribbling": 85,
+      "passing": 76,
+      "technique": 82,
+      "composure": 68,
+      "decisions": 70
+    }
+  },
+  {
+    "_id": "74e91e8e-8653-428c-b537-06f0bdff8cf2",
+    "base_info": {
+      "name": "Warren Zaïre-Emery",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "France",
+      "position": "CM",
+      "age": 19,
+      "height": 178,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 139602,
+      "value_euro": 24383592,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "GoodValue",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 62,
+      "passing": 78,
+      "dribbling": 79,
+      "defending": 79,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 55,
+      "dribbling": 75,
+      "passing": 83,
+      "technique": 80,
+      "composure": 75,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "00be3f33-bae2-4007-b3fd-5c0ebd20eefa",
+    "base_info": {
+      "name": "Yankuba Minteh",
+      "club": "Brighton",
+      "team_id": 51,
+      "nation": "The Gambia",
+      "position": "RW",
+      "age": 20,
+      "height": 180,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 40800,
+      "value_euro": 38250000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "EliteMentality",
+        "TwoFooted",
+        "MultiplePositions",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 88,
+      "shooting": 70,
+      "passing": 71,
+      "dribbling": 80,
+      "defending": 57,
+      "physical": 79
+    },
+    "attributes_detail": {
+      "finishing": 80,
+      "dribbling": 81,
+      "passing": 72,
+      "technique": 77,
+      "composure": 75,
+      "decisions": 65
+    }
+  },
+  {
+    "_id": "6cdc9eed-c7bb-46ff-8609-1f7bba17fe0b",
+    "base_info": {
+      "name": "Kobbie Mainoo",
+      "club": "Man Utd",
+      "team_id": null,
+      "nation": "England",
+      "position": "CM",
+      "age": 20,
+      "height": 183,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 10000,
+      "value_euro": 45315000,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 70,
+      "passing": 71,
+      "dribbling": 84,
+      "defending": 68,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 77,
+      "dribbling": 80,
+      "passing": 79,
+      "technique": 85,
+      "composure": 85,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "cee35e6f-ea41-4031-876d-9ab50c763070",
+    "base_info": {
+      "name": "Miloš Kerkez",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "Hungary",
+      "position": "LB",
+      "age": 21,
+      "height": 176,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 140000,
+      "value_euro": 35955000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Speedster",
+        "Wall",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 58,
+      "passing": 75,
+      "dribbling": 79,
+      "defending": 80,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 50,
+      "dribbling": 76,
+      "passing": 76,
+      "technique": 80,
+      "composure": 71,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "405ab3eb-71d3-4dce-a6ad-319ede62e0e3",
+    "base_info": {
+      "name": "Joško Gvardiol",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "Croatia",
+      "position": "LB",
+      "age": 23,
+      "height": 185,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 200000,
+      "value_euro": 45135000,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 84,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "BigGamePlayer",
+        "WellRounded",
+        "Strong",
+        "Wall",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 63,
+      "passing": 80,
+      "dribbling": 78,
+      "defending": 80,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 72,
+      "dribbling": 77,
+      "passing": 85,
+      "technique": 78,
+      "composure": 86,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "8e38c959-e5b3-4110-ac75-c7bc0badcff1",
+    "base_info": {
+      "name": "Alejandro Balde",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "LB",
+      "age": 21,
+      "height": 175,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 73025,
+      "value_euro": 34312032,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 89,
+      "shooting": 68,
+      "passing": 78,
+      "dribbling": 80,
+      "defending": 71,
+      "physical": 77
+    },
+    "attributes_detail": {
+      "finishing": 67,
+      "dribbling": 81,
+      "passing": 79,
+      "technique": 80,
+      "composure": 73,
+      "decisions": 72
+    }
+  },
+  {
+    "_id": "a26d83e7-b05c-42c5-afcb-2bd372bc672f",
+    "base_info": {
+      "name": "Xavi Simons",
+      "club": "Tottenham",
+      "team_id": 47,
+      "nation": "Netherlands",
+      "position": "AM",
+      "age": 22,
+      "height": 179,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 200000,
+      "value_euro": 49050000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "Adaptable",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 81,
+      "shooting": 76,
+      "passing": 79,
+      "dribbling": 82,
+      "defending": 58,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 73,
+      "dribbling": 89,
+      "passing": 84,
+      "technique": 85,
+      "composure": 80,
+      "decisions": 76
+    }
+  },
+  {
+    "_id": "9b75e1e6-73ca-40bc-9295-43e7737106c7",
+    "base_info": {
+      "name": "Jérémy Doku",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "Belgium",
+      "position": "LW",
+      "age": 23,
+      "height": 171,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 55200,
+      "value_euro": 58500000,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 85,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Speedster",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 89,
+      "shooting": 62,
+      "passing": 75,
+      "dribbling": 83,
+      "defending": 48,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 69,
+      "dribbling": 88,
+      "passing": 80,
+      "technique": 81,
+      "composure": 75,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "cb29b984-9b96-495e-88c9-9a81475ddcbf",
+    "base_info": {
+      "name": "Gavi",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "CM",
+      "age": 20,
+      "height": 173,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 155557,
+      "value_euro": 41747664,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "WellRounded",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 74,
+      "shooting": 70,
+      "passing": 80,
+      "dribbling": 80,
+      "defending": 74,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 69,
+      "dribbling": 78,
+      "passing": 82,
+      "technique": 82,
+      "composure": 73,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "16a4b158-8ab8-45c9-bbf2-0ad3e75cdf8a",
+    "base_info": {
+      "name": "Savinho",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "Brazil",
+      "position": "RW",
+      "age": 21,
+      "height": 173,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 120000,
+      "value_euro": 53100000,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 86,
+      "shooting": 68,
+      "passing": 80,
+      "dribbling": 85,
+      "defending": 38,
+      "physical": 63
+    },
+    "attributes_detail": {
+      "finishing": 72,
+      "dribbling": 87,
+      "passing": 79,
+      "technique": 88,
+      "composure": 75,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "af4f83af-3c7d-4d42-97bd-ec35bfb3b3d1",
+    "base_info": {
+      "name": "Álex Baena",
+      "club": "Atlético Madrid",
+      "team_id": 530,
+      "nation": "Spain",
+      "position": "AM",
+      "age": 23,
+      "height": 174,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 103486,
+      "value_euro": 49311636,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 84,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "Adaptable",
+        "FreekickSpecialist",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 78,
+      "passing": 87,
+      "dribbling": 79,
+      "defending": 61,
+      "physical": 72
+    },
+    "attributes_detail": {
+      "finishing": 79,
+      "dribbling": 81,
+      "passing": 89,
+      "technique": 85,
+      "composure": 70,
+      "decisions": 86
+    }
+  },
+  {
+    "_id": "b39ef88e-aaf1-463e-8150-9e7d71abaa8f",
+    "base_info": {
+      "name": "Nico Williams",
+      "club": "Athletic Bilbao",
+      "team_id": null,
+      "nation": "Spain",
+      "position": "RW",
+      "age": 22,
+      "height": 181,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 268493,
+      "value_euro": 58022840,
+      "release_clause": 0,
+      "contract_end": "2035"
+    },
+    "game_stats": {
+      "ca": 86,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "WellRounded",
+        "Speedster",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Peaked",
+        "MultiplePositions",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 72,
+      "passing": 80,
+      "dribbling": 77,
+      "defending": 65,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 76,
+      "dribbling": 82,
+      "passing": 82,
+      "technique": 88,
+      "composure": 81,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "8ccf69ba-d7b8-46bb-a02a-f1e8d86d11d3",
+    "base_info": {
+      "name": "Archie Gray",
+      "club": "Tottenham",
+      "team_id": 47,
+      "nation": "England",
+      "position": "CM",
+      "age": 19,
+      "height": 182,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 75000,
+      "value_euro": 26077500,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 64,
+      "passing": 73,
+      "dribbling": 76,
+      "defending": 73,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 61,
+      "dribbling": 75,
+      "passing": 80,
+      "technique": 83,
+      "composure": 82,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "0604b99f-df20-47b1-bf61-814623ca9244",
+    "base_info": {
+      "name": "Matteo Palma",
+      "club": "Udinese",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "CB",
+      "age": 17,
+      "height": 194,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 3157,
+      "value_euro": 262502,
+      "release_clause": 0,
+      "contract_end": "2026"
+    },
+    "game_stats": {
+      "ca": 70,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "ContractExpiring",
+        "UnderratedGem"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 46,
+      "passing": 63,
+      "dribbling": 69,
+      "defending": 74,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 50,
+      "dribbling": 56,
+      "passing": 71,
+      "technique": 61,
+      "composure": 68,
+      "decisions": 73
+    }
+  },
+  {
+    "_id": "d02b422e-e09d-4c7f-b7da-e449eafa3612",
+    "base_info": {
+      "name": "Toni Fernández",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "AM",
+      "age": 16,
+      "height": 179,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 1957,
+      "value_euro": 291670,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 68,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "PenaltyExpert",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 72,
+      "passing": 72,
+      "dribbling": 75,
+      "defending": 44,
+      "physical": 62
+    },
+    "attributes_detail": {
+      "finishing": 74,
+      "dribbling": 78,
+      "passing": 74,
+      "technique": 81,
+      "composure": 70,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "7d90ce8d-1beb-44fe-9d6f-d4bafd7d4539",
+    "base_info": {
+      "name": "Saïd El Mala",
+      "club": "1. FC Köln",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "LW",
+      "age": 18,
+      "height": 187,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 16573,
+      "value_euro": 2916697,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 72,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "BigGamePlayer",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 81,
+      "shooting": 70,
+      "passing": 69,
+      "dribbling": 80,
+      "defending": 52,
+      "physical": 72
+    },
+    "attributes_detail": {
+      "finishing": 69,
+      "dribbling": 87,
+      "passing": 70,
+      "technique": 83,
+      "composure": 68,
+      "decisions": 62
+    }
+  },
+  {
+    "_id": "55babec4-fb1a-4097-86a2-a57cce7e759a",
+    "base_info": {
+      "name": "Vitor Roque",
+      "club": "Palmeiras",
+      "team_id": 121,
+      "nation": "Brazil",
+      "position": "ST",
+      "age": 20,
+      "height": 172,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 16008,
+      "value_euro": 8566121,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Speedster",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 74,
+      "passing": 70,
+      "dribbling": 77,
+      "defending": 56,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 75,
+      "dribbling": 76,
+      "passing": 70,
+      "technique": 80,
+      "composure": 72,
+      "decisions": 71
+    }
+  },
+  {
+    "_id": "ab2ad997-91f5-4759-8456-d407d03fc513",
+    "base_info": {
+      "name": "Lucas Chevalier",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "France",
+      "position": "GK",
+      "age": 23,
+      "height": 189,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 85334,
+      "value_euro": 25375272,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "BigGamePlayer",
+        "ShotStopper",
+        "Playmaker",
+        "EliteMentality",
+        "RoundedGoalkeeper",
+        "PlaymakingGoalkeeper",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 70,
+      "shooting": 18,
+      "passing": 66,
+      "dribbling": 62,
+      "defending": 41,
+      "physical": 77
+    },
+    "attributes_detail": {
+      "finishing": 21,
+      "dribbling": 28,
+      "passing": 85,
+      "technique": 76,
+      "composure": 79,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "1ad3e19d-eb98-4f92-af03-ccfaee14dc4b",
+    "base_info": {
+      "name": "Mason Greenwood",
+      "club": "OM",
+      "team_id": null,
+      "nation": "England",
+      "position": "RW",
+      "age": 23,
+      "height": 183,
+      "foot": "Both"
+    },
+    "market_info": {
+      "wage_euro": 75618,
+      "value_euro": 35155932,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "HighPotential",
+        "PenaltyExpert",
+        "Speedster",
+        "EliteMentality",
+        "TwoFooted",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 84,
+      "passing": 79,
+      "dribbling": 81,
+      "defending": 41,
+      "physical": 66
+    },
+    "attributes_detail": {
+      "finishing": 85,
+      "dribbling": 86,
+      "passing": 84,
+      "technique": 83,
+      "composure": 79,
+      "decisions": 69
+    }
+  },
+  {
+    "_id": "aa14c519-0ebb-48b9-97a6-d105bc03de54",
+    "base_info": {
+      "name": "Evan Ferguson",
+      "club": "Brighton",
+      "team_id": 51,
+      "nation": "Republic of Ireland",
+      "position": "ST",
+      "age": 20,
+      "height": 183,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 50000,
+      "value_euro": 30150000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 80,
+      "passing": 65,
+      "dribbling": 70,
+      "defending": 49,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 80,
+      "dribbling": 69,
+      "passing": 74,
+      "technique": 81,
+      "composure": 72,
+      "decisions": 76
+    }
+  },
+  {
+    "_id": "bb0911b1-0c73-44c0-9b40-3f2424422a5b",
+    "base_info": {
+      "name": "Rayan Cherki",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "France",
+      "position": "LW",
+      "age": 21,
+      "height": 177,
+      "foot": "Both"
+    },
+    "market_info": {
+      "wage_euro": 110000,
+      "value_euro": 45000000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "TwoFooted",
+        "FreekickSpecialist",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 70,
+      "passing": 81,
+      "dribbling": 83,
+      "defending": 33,
+      "physical": 72
+    },
+    "attributes_detail": {
+      "finishing": 74,
+      "dribbling": 92,
+      "passing": 81,
+      "technique": 87,
+      "composure": 83,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "7c5f5409-fb44-4e14-8008-9a5fc8fdd204",
+    "base_info": {
+      "name": "Mateus Fernandes",
+      "club": "West Ham",
+      "team_id": 48,
+      "nation": "Portugal",
+      "position": "AM",
+      "age": 20,
+      "height": 178,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 60000,
+      "value_euro": 29925000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "Playmaker",
+        "Mercurial",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 73,
+      "shooting": 66,
+      "passing": 78,
+      "dribbling": 79,
+      "defending": 71,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 67,
+      "dribbling": 80,
+      "passing": 82,
+      "technique": 85,
+      "composure": 83,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "e2354755-2113-4b88-b70f-3cb26c5f4564",
+    "base_info": {
+      "name": "Tino Livramento",
+      "club": "Newcastle",
+      "team_id": 34,
+      "nation": "England",
+      "position": "RB",
+      "age": 22,
+      "height": 185,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 75000,
+      "value_euro": 39397500,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "Speedster",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 86,
+      "shooting": 50,
+      "passing": 74,
+      "dribbling": 77,
+      "defending": 76,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 62,
+      "dribbling": 82,
+      "passing": 75,
+      "technique": 79,
+      "composure": 74,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "5b8d1d99-6a87-468a-b22e-b2a377080f1b",
+    "base_info": {
+      "name": "Álvaro Carreras",
+      "club": "Real Madrid",
+      "team_id": 541,
+      "nation": "Spain",
+      "position": "LB",
+      "age": 22,
+      "height": 186,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 149164,
+      "value_euro": 29750318,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 70,
+      "passing": 76,
+      "dribbling": 81,
+      "defending": 77,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 81,
+      "passing": 83,
+      "technique": 83,
+      "composure": 84,
+      "decisions": 82
+    }
+  },
+  {
+    "_id": "dce0998b-00d3-49c8-846b-73354b1e619f",
+    "base_info": {
+      "name": "Levi Colwill",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "England",
+      "position": "CB",
+      "age": 22,
+      "height": 187,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 75000,
+      "value_euro": 46575000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "Speedster",
+        "Strong",
+        "Wall",
+        "Tireless",
+        "TwoFooted",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 30,
+      "passing": 69,
+      "dribbling": 75,
+      "defending": 81,
+      "physical": 81
+    },
+    "attributes_detail": {
+      "finishing": 38,
+      "dribbling": 70,
+      "passing": 85,
+      "technique": 82,
+      "composure": 86,
+      "decisions": 83
+    }
+  },
+  {
+    "_id": "49f401aa-da95-4625-9cf1-a1cb971ecf98",
+    "base_info": {
+      "name": "Adam Wharton",
+      "club": "Crystal Palace",
+      "team_id": 52,
+      "nation": "England",
+      "position": "CM",
+      "age": 21,
+      "height": 182,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 45000,
+      "value_euro": 37620000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Playmaker",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 73,
+      "shooting": 54,
+      "passing": 82,
+      "dribbling": 76,
+      "defending": 73,
+      "physical": 74
+    },
+    "attributes_detail": {
+      "finishing": 47,
+      "dribbling": 76,
+      "passing": 85,
+      "technique": 83,
+      "composure": 82,
+      "decisions": 82
+    }
+  },
+  {
+    "_id": "bfd6e8c2-a774-4318-bf82-fce8b4691465",
+    "base_info": {
+      "name": "Amad",
+      "club": "Man Utd",
+      "team_id": null,
+      "nation": "Ivory Coast",
+      "position": "RW",
+      "age": 22,
+      "height": 173,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 100000,
+      "value_euro": 45000000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Speedster",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "MultiplePositions",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 84,
+      "shooting": 78,
+      "passing": 76,
+      "dribbling": 83,
+      "defending": 50,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 75,
+      "dribbling": 83,
+      "passing": 83,
+      "technique": 85,
+      "composure": 78,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "30157d41-de91-4183-9490-76ad0cb8c9dc",
+    "base_info": {
+      "name": "Willian Pacho",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "Ecuador",
+      "position": "CB",
+      "age": 23,
+      "height": 188,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 75452,
+      "value_euro": 36400388,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 85,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Strong",
+        "Wall",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Peaked",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 44,
+      "passing": 70,
+      "dribbling": 75,
+      "defending": 84,
+      "physical": 86
+    },
+    "attributes_detail": {
+      "finishing": 44,
+      "dribbling": 69,
+      "passing": 80,
+      "technique": 72,
+      "composure": 83,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "41a55ecb-2262-4386-8afc-82d3dea1ebfa",
+    "base_info": {
+      "name": "Ryan Gravenberch",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "Netherlands",
+      "position": "CM",
+      "age": 23,
+      "height": 190,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 160000,
+      "value_euro": 50445000,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 84,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "WellRounded",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 63,
+      "passing": 77,
+      "dribbling": 85,
+      "defending": 77,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 58,
+      "dribbling": 83,
+      "passing": 83,
+      "technique": 85,
+      "composure": 84,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "b1e1eb03-3a23-40a4-99a1-3862cc527435",
+    "base_info": {
+      "name": "Aleksandar Pavlović",
+      "club": "FC Bayern",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "CM",
+      "age": 21,
+      "height": 188,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 116017,
+      "value_euro": 24383592,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 90,
+      "fm_potential": 180,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "BigGamePlayer",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 64,
+      "passing": 81,
+      "dribbling": 73,
+      "defending": 72,
+      "physical": 80
+    },
+    "attributes_detail": {
+      "finishing": 55,
+      "dribbling": 73,
+      "passing": 88,
+      "technique": 81,
+      "composure": 89,
+      "decisions": 84
+    }
+  },
+  {
+    "_id": "b5b9b482-aa7b-4f64-9a1c-e3da38eae21c",
+    "base_info": {
+      "name": "Hugo Ekitiké",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "France",
+      "position": "ST",
+      "age": 23,
+      "height": 190,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 250000,
+      "value_euro": 51750000,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 83,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Speedster",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 77,
+      "passing": 76,
+      "dribbling": 85,
+      "defending": 49,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 79,
+      "dribbling": 82,
+      "passing": 83,
+      "technique": 86,
+      "composure": 75,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "fa4e3ff6-5625-4e0f-8072-2389966f42bd",
+    "base_info": {
+      "name": "Tom Bischof",
+      "club": "FC Bayern",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "CM",
+      "age": 20,
+      "height": 176,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 99442,
+      "value_euro": 9605658,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "FreekickSpecialist",
+        "LongrangeSpecialist",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 70,
+      "shooting": 76,
+      "passing": 81,
+      "dribbling": 75,
+      "defending": 74,
+      "physical": 75
+    },
+    "attributes_detail": {
+      "finishing": 65,
+      "dribbling": 77,
+      "passing": 80,
+      "technique": 80,
+      "composure": 74,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "bc239dfc-a19a-4a2a-863c-359e8721a74b",
+    "base_info": {
+      "name": "Kennet Eichhorn",
+      "club": "Hertha BSC",
+      "team_id": null,
+      "nation": "Germany",
+      "position": "DM",
+      "age": 15,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 55,
+      "value_euro": 942093,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 66,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 51,
+      "passing": 67,
+      "dribbling": 68,
+      "defending": 69,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 47,
+      "dribbling": 68,
+      "passing": 76,
+      "technique": 77,
+      "composure": 73,
+      "decisions": 70
+    }
+  },
+  {
+    "_id": "260327c1-0539-4029-8968-b85211fcece0",
+    "base_info": {
+      "name": "Kees Smit",
+      "club": "AZ",
+      "team_id": null,
+      "nation": "Netherlands",
+      "position": "AM",
+      "age": 19,
+      "height": 184,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 1944,
+      "value_euro": 8127863,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 76,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Mercurial",
+        "GoodValue",
+        "VariablePotential",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 74,
+      "shooting": 72,
+      "passing": 72,
+      "dribbling": 77,
+      "defending": 59,
+      "physical": 73
+    },
+    "attributes_detail": {
+      "finishing": 71,
+      "dribbling": 80,
+      "passing": 75,
+      "technique": 81,
+      "composure": 76,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "18d358ab-938c-4ecf-b165-8897327ce05d",
+    "base_info": {
+      "name": "Francesco Camarda",
+      "club": "AC Milan",
+      "team_id": 489,
+      "nation": "Italy",
+      "position": "ST",
+      "age": 17,
+      "height": 184,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 24597,
+      "value_euro": 1555571,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 70,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 74,
+      "passing": 64,
+      "dribbling": 73,
+      "defending": 39,
+      "physical": 68
+    },
+    "attributes_detail": {
+      "finishing": 82,
+      "dribbling": 73,
+      "passing": 69,
+      "technique": 76,
+      "composure": 74,
+      "decisions": 61
+    }
+  },
+  {
+    "_id": "f0fadb34-d16b-4bbb-b2bb-cc6d734d8c2c",
+    "base_info": {
+      "name": "Francesco Pio Esposito",
+      "club": "Inter",
+      "team_id": null,
+      "nation": "Italy",
+      "position": "ST",
+      "age": 20,
+      "height": 189,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 30745,
+      "value_euro": 9566768,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "GoodValue",
+        "VariablePotential",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 78,
+      "shooting": 76,
+      "passing": 61,
+      "dribbling": 79,
+      "defending": 41,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 82,
+      "dribbling": 79,
+      "passing": 76,
+      "technique": 82,
+      "composure": 75,
+      "decisions": 76
+    }
+  },
+  {
+    "_id": "041c6af9-1292-4372-9706-e29883fee75c",
+    "base_info": {
+      "name": "Tyler Dibling",
+      "club": "Everton",
+      "team_id": 45,
+      "nation": "England",
+      "position": "RW",
+      "age": 19,
+      "height": 178,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 40000,
+      "value_euro": 26100000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Playmaker",
+        "Mercurial",
+        "VariablePotential",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 72,
+      "passing": 77,
+      "dribbling": 83,
+      "defending": 53,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 87,
+      "passing": 79,
+      "technique": 81,
+      "composure": 78,
+      "decisions": 72
+    }
+  },
+  {
+    "_id": "721fa5d5-f7a2-4ba0-8287-4412aa965546",
+    "base_info": {
+      "name": "Sverre Nypan",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "Norway",
+      "position": "AM",
+      "age": 18,
+      "height": 182,
+      "foot": "Both"
+    },
+    "market_info": {
+      "wage_euro": 40000,
+      "value_euro": 6840000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 71,
+      "pa": 93,
+      "fm_potential": 186,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "GoodValue",
+        "VariablePotential",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 74,
+      "shooting": 62,
+      "passing": 75,
+      "dribbling": 75,
+      "defending": 61,
+      "physical": 66
+    },
+    "attributes_detail": {
+      "finishing": 58,
+      "dribbling": 75,
+      "passing": 76,
+      "technique": 76,
+      "composure": 65,
+      "decisions": 68
+    }
+  },
+  {
+    "_id": "1f7bc3a1-dbd1-4be4-8720-3f44232843f2",
+    "base_info": {
+      "name": "Renato Veiga",
+      "club": "Villarreal",
+      "team_id": 533,
+      "nation": "Portugal",
+      "position": "CB",
+      "age": 21,
+      "height": 190,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 48142,
+      "value_euro": 26600284,
+      "release_clause": 0,
+      "contract_end": "2032"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "EliteMentality",
+        "TwoFooted",
+        "Adaptable"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 76,
+      "shooting": 61,
+      "passing": 69,
+      "dribbling": 75,
+      "defending": 79,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 52,
+      "dribbling": 72,
+      "passing": 76,
+      "technique": 75,
+      "composure": 78,
+      "decisions": 80
+    }
+  },
+  {
+    "_id": "a1e1dd75-8a31-4a0a-898f-3ac0073cb39e",
+    "base_info": {
+      "name": "Lewis Hall",
+      "club": "Newcastle",
+      "team_id": 34,
+      "nation": "England",
+      "position": "LB",
+      "age": 20,
+      "height": 179,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 50000,
+      "value_euro": 26775000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 78,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "PenaltyExpert",
+        "Smart",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 79,
+      "shooting": 67,
+      "passing": 78,
+      "dribbling": 76,
+      "defending": 75,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 66,
+      "dribbling": 76,
+      "passing": 76,
+      "technique": 76,
+      "composure": 81,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "9218af35-9cc3-4e77-b8f7-437153fd2ee1",
+    "base_info": {
+      "name": "Cristhian Mosquera",
+      "club": "Arsenal",
+      "team_id": 42,
+      "nation": "Spain",
+      "position": "CB",
+      "age": 21,
+      "height": 191,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 60000,
+      "value_euro": 33210000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Strong",
+        "Wall",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 58,
+      "passing": 72,
+      "dribbling": 74,
+      "defending": 83,
+      "physical": 81
+    },
+    "attributes_detail": {
+      "finishing": 57,
+      "dribbling": 71,
+      "passing": 76,
+      "technique": 69,
+      "composure": 76,
+      "decisions": 76
+    }
+  },
+  {
+    "_id": "eb60af5a-5e3f-4bfe-b646-048f0609e37f",
+    "base_info": {
+      "name": "Conor Bradley",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "Northern Ireland",
+      "position": "RWB",
+      "age": 21,
+      "height": 181,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 120000,
+      "value_euro": 30217500,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Speedster",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 85,
+      "shooting": 57,
+      "passing": 78,
+      "dribbling": 79,
+      "defending": 75,
+      "physical": 71
+    },
+    "attributes_detail": {
+      "finishing": 59,
+      "dribbling": 75,
+      "passing": 80,
+      "technique": 79,
+      "composure": 78,
+      "decisions": 76
+    }
+  },
+  {
+    "_id": "c005458f-2e3a-45bc-909a-d0791b25b1b4",
+    "base_info": {
+      "name": "Morgan Rogers",
+      "club": "Aston Villa",
+      "team_id": 66,
+      "nation": "England",
+      "position": "LW",
+      "age": 22,
+      "height": 187,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 115000,
+      "value_euro": 45000000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Speedster",
+        "EliteMentality",
+        "TwoFooted",
+        "MultiplePositions"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 83,
+      "shooting": 78,
+      "passing": 74,
+      "dribbling": 85,
+      "defending": 60,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 78,
+      "dribbling": 87,
+      "passing": 74,
+      "technique": 83,
+      "composure": 75,
+      "decisions": 68
+    }
+  },
+  {
+    "_id": "4295f57f-90b1-4d28-a573-0576322923e4",
+    "base_info": {
+      "name": "Illia Zabarnyi",
+      "club": "Paris SG",
+      "team_id": null,
+      "nation": "Ukraine",
+      "position": "CB",
+      "age": 22,
+      "height": 186,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 103704,
+      "value_euro": 23100246,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "BigGamePlayer",
+        "Strong",
+        "Wall",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 37,
+      "passing": 57,
+      "dribbling": 72,
+      "defending": 83,
+      "physical": 84
+    },
+    "attributes_detail": {
+      "finishing": 36,
+      "dribbling": 63,
+      "passing": 76,
+      "technique": 74,
+      "composure": 87,
+      "decisions": 82
+    }
+  },
+  {
+    "_id": "2b5a15bc-aa49-47c6-b75c-05864322c9ad",
+    "base_info": {
+      "name": "Ousmane Diomande",
+      "club": "Sporting CP",
+      "team_id": 228,
+      "nation": "Ivory Coast",
+      "position": "CB",
+      "age": 21,
+      "height": 190,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 25523,
+      "value_euro": 35000368,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Strong",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "AerialThreat"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 62,
+      "passing": 68,
+      "dribbling": 73,
+      "defending": 78,
+      "physical": 83
+    },
+    "attributes_detail": {
+      "finishing": 56,
+      "dribbling": 69,
+      "passing": 80,
+      "technique": 75,
+      "composure": 78,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "9a928573-d5b8-40cb-8bb4-3f747189314c",
+    "base_info": {
+      "name": "Alejandro Garnacho",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "Argentina",
+      "position": "LW",
+      "age": 21,
+      "height": 180,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 90000,
+      "value_euro": 38250000,
+      "release_clause": 0,
+      "contract_end": "2032"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 88,
+      "shooting": 74,
+      "passing": 69,
+      "dribbling": 81,
+      "defending": 38,
+      "physical": 74
+    },
+    "attributes_detail": {
+      "finishing": 74,
+      "dribbling": 84,
+      "passing": 72,
+      "technique": 78,
+      "composure": 77,
+      "decisions": 55
+    }
+  },
+  {
+    "_id": "07675c4d-46aa-4112-ba93-72cd86ac0c09",
+    "base_info": {
+      "name": "Giorgio Scalvini",
+      "club": "Atalanta",
+      "team_id": 499,
+      "nation": "Italy",
+      "position": "CB",
+      "age": 21,
+      "height": 194,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 46202,
+      "value_euro": 16800180,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 80,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "InjuryProne",
+        "Smart",
+        "BigGamePlayer",
+        "Wall",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 74,
+      "shooting": 56,
+      "passing": 71,
+      "dribbling": 74,
+      "defending": 82,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 52,
+      "dribbling": 72,
+      "passing": 76,
+      "technique": 79,
+      "composure": 75,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "59382b0b-dfb0-4de9-ad91-123adffa2121",
+    "base_info": {
+      "name": "Harvey Elliott",
+      "club": "Liverpool",
+      "team_id": 40,
+      "nation": "England",
+      "position": "AM",
+      "age": 22,
+      "height": 170,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 85000,
+      "value_euro": 45000000,
+      "release_clause": 0,
+      "contract_end": "2027"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Smart",
+        "WellRounded",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 72,
+      "shooting": 66,
+      "passing": 84,
+      "dribbling": 84,
+      "defending": 64,
+      "physical": 73
+    },
+    "attributes_detail": {
+      "finishing": 62,
+      "dribbling": 81,
+      "passing": 85,
+      "technique": 85,
+      "composure": 84,
+      "decisions": 83
+    }
+  },
+  {
+    "_id": "29280b92-85be-4390-8c08-e6b0a2828e37",
+    "base_info": {
+      "name": "Jamie Gittens",
+      "club": "Chelsea",
+      "team_id": 49,
+      "nation": "England",
+      "position": "LW",
+      "age": 20,
+      "height": 175,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 125000,
+      "value_euro": 38250000,
+      "release_clause": 0,
+      "contract_end": "2032"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "TwoFooted"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 88,
+      "shooting": 71,
+      "passing": 68,
+      "dribbling": 81,
+      "defending": 48,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 87,
+      "passing": 70,
+      "technique": 84,
+      "composure": 69,
+      "decisions": 65
+    }
+  },
+  {
+    "_id": "c0903c70-6bad-4851-8488-0f916617b493",
+    "base_info": {
+      "name": "Pablo Barrios",
+      "club": "Atlético Madrid",
+      "team_id": 530,
+      "nation": "Spain",
+      "position": "CM",
+      "age": 22,
+      "height": 181,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 65578,
+      "value_euro": 33250352,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Playmaker",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 79,
+      "shooting": 78,
+      "passing": 78,
+      "dribbling": 75,
+      "defending": 75,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 73,
+      "dribbling": 75,
+      "passing": 82,
+      "technique": 82,
+      "composure": 76,
+      "decisions": 81
+    }
+  },
+  {
+    "_id": "125fbfee-5e63-4c6a-9728-08423233cb0c",
+    "base_info": {
+      "name": "Piero Hincapié",
+      "club": "Bayer 04",
+      "team_id": null,
+      "nation": "Ecuador",
+      "position": "CB",
+      "age": 23,
+      "height": 184,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 82868,
+      "value_euro": 26600282,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Strong",
+        "Wall",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 48,
+      "passing": 75,
+      "dribbling": 76,
+      "defending": 83,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 49,
+      "dribbling": 73,
+      "passing": 80,
+      "technique": 75,
+      "composure": 80,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "07ce5225-6707-4114-b0fa-b5b5ad242a3a",
+    "base_info": {
+      "name": "Fermín",
+      "club": "Barcelona",
+      "team_id": 529,
+      "nation": "Spain",
+      "position": "AM",
+      "age": 22,
+      "height": 175,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 76266,
+      "value_euro": 42156008,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "BigGamePlayer",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "MultiplePositions",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 77,
+      "shooting": 82,
+      "passing": 77,
+      "dribbling": 81,
+      "defending": 58,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 76,
+      "dribbling": 81,
+      "passing": 79,
+      "technique": 82,
+      "composure": 74,
+      "decisions": 79
+    }
+  },
+  {
+    "_id": "262a91ad-21c3-48f6-819f-511e553475c9",
+    "base_info": {
+      "name": "Riccardo Calafiori",
+      "club": "Arsenal",
+      "team_id": 42,
+      "nation": "Italy",
+      "position": "CB",
+      "age": 23,
+      "height": 183,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 65000,
+      "value_euro": 44145000,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "Smart",
+        "Wall",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 64,
+      "passing": 78,
+      "dribbling": 77,
+      "defending": 81,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 54,
+      "dribbling": 76,
+      "passing": 83,
+      "technique": 79,
+      "composure": 83,
+      "decisions": 81
+    }
+  },
+  {
+    "_id": "c836ce7a-72eb-4e23-adcb-aa5ef5c96f3d",
+    "base_info": {
+      "name": "Benjamin Šeško",
+      "club": "Man Utd",
+      "team_id": null,
+      "nation": "Slovenia",
+      "position": "ST",
+      "age": 22,
+      "height": 195,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 230000,
+      "value_euro": 45000000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 81,
+      "pa": 89,
+      "fm_potential": 178,
+      "tags": [
+        "WellKnown",
+        "HighPotential",
+        "PenaltyExpert",
+        "Strong",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 79,
+      "passing": 64,
+      "dribbling": 80,
+      "defending": 49,
+      "physical": 82
+    },
+    "attributes_detail": {
+      "finishing": 80,
+      "dribbling": 78,
+      "passing": 71,
+      "technique": 80,
+      "composure": 72,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "9f67647c-84f1-4b54-8431-5c6a47647777",
+    "base_info": {
+      "name": "Niccolò Pisilli",
+      "club": "AS Roma",
+      "team_id": null,
+      "nation": "Italy",
+      "position": "CM",
+      "age": 20,
+      "height": 181,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 55342,
+      "value_euro": 7758415,
+      "release_clause": 0,
+      "contract_end": "2029"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 88,
+      "fm_potential": 176,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 74,
+      "passing": 76,
+      "dribbling": 78,
+      "defending": 65,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 75,
+      "dribbling": 74,
+      "passing": 81,
+      "technique": 83,
+      "composure": 74,
+      "decisions": 77
+    }
+  },
+  {
+    "_id": "cd7e5458-2493-4e01-92d4-d021773c4e84",
+    "base_info": {
+      "name": "Nico O'Reilly",
+      "club": "Man City",
+      "team_id": null,
+      "nation": "England",
+      "position": "LB",
+      "age": 20,
+      "height": 193,
+      "foot": "Left"
+    },
+    "market_info": {
+      "wage_euro": 60000,
+      "value_euro": 22185000,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Professional",
+        "EliteMentality",
+        "Tireless",
+        "TwoFooted",
+        "Adaptable",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 58,
+      "passing": 73,
+      "dribbling": 77,
+      "defending": 69,
+      "physical": 70
+    },
+    "attributes_detail": {
+      "finishing": 68,
+      "dribbling": 76,
+      "passing": 77,
+      "technique": 81,
+      "composure": 79,
+      "decisions": 74
+    }
+  },
+  {
+    "_id": "b57e7207-d8f6-4a23-8fd6-d315cc0f932a",
+    "base_info": {
+      "name": "Mathys Tel",
+      "club": "Tottenham",
+      "team_id": 47,
+      "nation": "France",
+      "position": "LW",
+      "age": 20,
+      "height": 183,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 90000,
+      "value_euro": 26100000,
+      "release_clause": 0,
+      "contract_end": "2031"
+    },
+    "game_stats": {
+      "ca": 77,
+      "pa": 87,
+      "fm_potential": 174,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Speedster",
+        "Professional",
+        "EliteMentality",
+        "TwoFooted",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 82,
+      "shooting": 74,
+      "passing": 71,
+      "dribbling": 77,
+      "defending": 49,
+      "physical": 76
+    },
+    "attributes_detail": {
+      "finishing": 74,
+      "dribbling": 80,
+      "passing": 74,
+      "technique": 78,
+      "composure": 69,
+      "decisions": 67
+    }
+  },
+  {
+    "_id": "7f2a6d40-6b26-4bcf-b19b-d26175317112",
+    "base_info": {
+      "name": "Malik Tillman",
+      "club": "Bayer 04",
+      "team_id": null,
+      "nation": "United States",
+      "position": "AM",
+      "age": 23,
+      "height": 187,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 99442,
+      "value_euro": 27611406,
+      "release_clause": 0,
+      "contract_end": "2030"
+    },
+    "game_stats": {
+      "ca": 82,
+      "pa": 86,
+      "fm_potential": 172,
+      "tags": [
+        "HighPotential",
+        "Playmaker",
+        "Mercurial",
+        "EliteMentality",
+        "TwoFooted",
+        "FreekickSpecialist",
+        "LongrangeSpecialist"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 79,
+      "shooting": 78,
+      "passing": 76,
+      "dribbling": 79,
+      "defending": 54,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 73,
+      "dribbling": 82,
+      "passing": 79,
+      "technique": 83,
+      "composure": 79,
+      "decisions": 75
+    }
+  },
+  {
+    "_id": "3af05670-3677-47af-8fb5-e14c4626d8ac",
+    "base_info": {
+      "name": "Santiago Castro",
+      "club": "Bologna",
+      "team_id": 500,
+      "nation": "Argentina",
+      "position": "ST",
+      "age": 20,
+      "height": 182,
+      "foot": "Right"
+    },
+    "market_info": {
+      "wage_euro": 15456,
+      "value_euro": 14000149,
+      "release_clause": 0,
+      "contract_end": "2028"
+    },
+    "game_stats": {
+      "ca": 79,
+      "pa": 86,
+      "fm_potential": 172,
+      "tags": [
+        "HighPotential",
+        "Wonderkid",
+        "Smart",
+        "Playmaker",
+        "EliteMentality",
+        "TwoFooted",
+        "TeamPlayer",
+        "AerialThreat",
+        "HardWorker"
+      ]
+    },
+    "attributes_hex": {
+      "pace": 80,
+      "shooting": 80,
+      "passing": 78,
+      "dribbling": 79,
+      "defending": 63,
+      "physical": 78
+    },
+    "attributes_detail": {
+      "finishing": 76,
+      "dribbling": 74,
+      "passing": 79,
+      "technique": 79,
+      "composure": 72,
+      "decisions": 77
+    }
+  }
+]
